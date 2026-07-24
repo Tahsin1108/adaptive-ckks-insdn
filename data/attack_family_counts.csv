@@ -1,0 +1,9 @@
+attack_family,count
+DDoS,121942
+Probe,98129
+Normal,68423
+DoS,53616
+BruteForce,1405
+WebAttack,192
+Botnet,164
+Exploitation,17

@@ -1,0 +1,140 @@
+{
+  "phase2a_status": "READY_FOR_PHASE2B",
+  "models": {
+    "L24": {
+      "source_model_key": "k24_seed42_C1.0",
+      "feature_count": 24,
+      "feature_names": [
+        "Fwd_Header_Len",
+        "Dst_Port",
+        "Pkt_Len_Max",
+        "Pkt_Len_Std",
+        "Pkt_Len_Var",
+        "Pkt_Len_Mean",
+        "TotLen_Bwd_Pkts",
+        "Bwd_Pkt_Len_Max",
+        "Bwd_Pkt_Len_Mean",
+        "Fwd_Pkt_Len_Mean",
+        "Tot_Fwd_Pkts",
+        "Fwd_Pkt_Len_Max",
+        "Bwd_Pkt_Len_Std",
+        "TotLen_Fwd_Pkts",
+        "Tot_Bwd_Pkts",
+        "Src_Port",
+        "Protocol",
+        "Fwd_Pkts_s",
+        "Flow_Byts_s",
+        "Init_Bwd_Win_Byts",
+        "Bwd_Pkt_Len_Min",
+        "Bwd_IAT_Max",
+        "Bwd_IAT_Mean",
+        "Flow_IAT_Mean"
+      ],
+      "probability_thresholds": {
+        "max_macro_f1": 0.5743180202842911,
+        "target_fpr_1pct": 0.8661753440623348,
+        "target_fpr_2pct": 0.4991254116150172
+      },
+      "logit_thresholds": {
+        "max_macro_f1": 0.2994907442111545,
+        "target_fpr_1pct": 1.867556958600386,
+        "target_fpr_2pct": -0.00349835710781439
+      }
+    },
+    "L32": {
+      "source_model_key": "k32_seed42_C10.0",
+      "feature_count": 32,
+      "feature_names": [
+        "Fwd_Header_Len",
+        "Dst_Port",
+        "Pkt_Len_Max",
+        "Pkt_Len_Std",
+        "Pkt_Len_Var",
+        "Pkt_Len_Mean",
+        "TotLen_Bwd_Pkts",
+        "Bwd_Pkt_Len_Max",
+        "Bwd_Pkt_Len_Mean",
+        "Fwd_Pkt_Len_Mean",
+        "Tot_Fwd_Pkts",
+        "Fwd_Pkt_Len_Max",
+        "Bwd_Pkt_Len_Std",
+        "TotLen_Fwd_Pkts",
+        "Tot_Bwd_Pkts",
+        "Src_Port",
+        "Protocol",
+        "Fwd_Pkts_s",
+        "Flow_Byts_s",
+        "Init_Bwd_Win_Byts",
+        "Bwd_Pkt_Len_Min",
+        "Bwd_IAT_Max",
+        "Bwd_IAT_Mean",
+        "Flow_IAT_Mean",
+        "Flow_IAT_Max",
+        "Bwd_IAT_Tot",
+        "Flow_Pkts_s",
+        "Pkt_Len_Min",
+        "Down_Up_Ratio",
+        "Flow_IAT_Std",
+        "Flow_Duration",
+        "Fwd_Pkt_Len_Min"
+      ],
+      "probability_thresholds": {
+        "max_macro_f1": 0.6030630838196347,
+        "target_fpr_1pct": 0.8281480289865022,
+        "target_fpr_2pct": 0.10993805718661197
+      },
+      "logit_thresholds": {
+        "max_macro_f1": 0.41824444111942216,
+        "target_fpr_1pct": 1.5725584447621694,
+        "target_fpr_2pct": -2.091373968273603
+      }
+    }
+  },
+  "candidate_contexts": {
+    "lin8192_s35_compact": {
+      "context_id": "lin8192_s35_compact",
+      "poly_modulus_degree": 8192,
+      "coeff_mod_bit_sizes": [
+        55,
+        35,
+        55
+      ],
+      "scale_bits": 35,
+      "purpose": "Reduced-precision compact linear context.",
+      "slot_count": 4096,
+      "total_modulus_bits": 145
+    },
+    "lin8192_s40_compact": {
+      "context_id": "lin8192_s40_compact",
+      "poly_modulus_degree": 8192,
+      "coeff_mod_bit_sizes": [
+        60,
+        40,
+        60
+      ],
+      "scale_bits": 40,
+      "purpose": "High-precision compact linear context.",
+      "slot_count": 4096,
+      "total_modulus_bits": 160
+    }
+  },
+  "operational_profiles_to_confirm": {
+    "L24_BALANCED": {
+      "model_id": "L24",
+      "threshold_policy": "target_fpr_2pct",
+      "primary_context": "lin8192_s35_compact",
+      "comparison_context": "lin8192_s40_compact"
+    },
+    "L32_STRICT": {
+      "model_id": "L32",
+      "threshold_policy": "target_fpr_1pct",
+      "required_context": "lin8192_s40_compact"
+    },
+    "L32_HIGH_RECALL": {
+      "model_id": "L32",
+      "threshold_policy": "target_fpr_2pct",
+      "primary_context": "lin8192_s40_compact",
+      "lower_precision_candidate": "lin8192_s35_compact"
+    }
+  }
+}

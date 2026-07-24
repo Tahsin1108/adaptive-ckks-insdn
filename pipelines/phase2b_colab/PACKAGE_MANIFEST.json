@@ -1,0 +1,162 @@
+{
+  "README.md": {
+    "bytes": 3855,
+    "sha256": "b65a52ad55daa3e58823682d836f89721526822a36448e1a2c5485641be5751e"
+  },
+  "__pycache__/create_evaluation_bundle.cpython-313.pyc": {
+    "bytes": 2681,
+    "sha256": "bc18a920eda7c60e81b6a815b83c7c415b91fa69c5addc729b06c97d9d8e4621"
+  },
+  "__pycache__/phase2b_bootstrap.cpython-313.pyc": {
+    "bytes": 2976,
+    "sha256": "468f570ff1c156bcd5f2978c981516949bb10411d0db7cb5592ab66babdffdc6"
+  },
+  "__pycache__/phase2b_run.cpython-313.pyc": {
+    "bytes": 3649,
+    "sha256": "c8c7b398760e7c1dfe797ad944c37ab50e5b8feb309aad408dbadeafd4267f32"
+  },
+  "create_evaluation_bundle.py": {
+    "bytes": 1909,
+    "sha256": "f8a3868e7673428a58bf12c51350c58328c3305ff70485e3774c9c7d2df3ed55"
+  },
+  "phase2b_bootstrap.py": {
+    "bytes": 1703,
+    "sha256": "ff18792ee753ce8a8f9c9cff703f8a2ed99556d5fcd0912eec6da666ddd083cb"
+  },
+  "phase2b_run.py": {
+    "bytes": 2279,
+    "sha256": "6b7d0e5989f95b065a6b4f29b15ae62189a2e07dbdbbf369c574024d326d76f2"
+  },
+  "requirements_phase2b.txt": {
+    "bytes": 124,
+    "sha256": "b7fbc031aff569e499129a317a68a42456da528977576314c1f1484597aa53cc"
+  },
+  "src/phase2b/__init__.py": {
+    "bytes": 64,
+    "sha256": "1a727d100508daf794bcdfce876e62a6749d69c013a4d744cf322b770f0c3200"
+  },
+  "src/phase2b/__pycache__/__init__.cpython-313.pyc": {
+    "bytes": 243,
+    "sha256": "36448ac32993236ec9a67dababaf6d99be57cffb963a578a1e7d176e660cfc3e"
+  },
+  "src/phase2b/__pycache__/checkpoints.cpython-313.pyc": {
+    "bytes": 3691,
+    "sha256": "07d8b2ee30cce6a8dc3cc0afa32eaf9d2e65fc7176a51537f323acd2d4366aee"
+  },
+  "src/phase2b/__pycache__/ckks.cpython-313.pyc": {
+    "bytes": 3667,
+    "sha256": "181425eb97354977c65bba9196ba832868e1da9f4605bed85dbe9a291dd14f31"
+  },
+  "src/phase2b/__pycache__/config.cpython-313.pyc": {
+    "bytes": 5989,
+    "sha256": "0c95ff5a0335e1a01696e042d7ad38a50764654ad8ab104fba0b50a9c5b7d894"
+  },
+  "src/phase2b/__pycache__/context_validation.cpython-313.pyc": {
+    "bytes": 4922,
+    "sha256": "c14b27fd9c280d5c1bfd8a769ed5f033bad4fd0fc1b769e2ef394e77445029a1"
+  },
+  "src/phase2b/__pycache__/data.cpython-313.pyc": {
+    "bytes": 6920,
+    "sha256": "654fc4a6d0312e24d88696d17174b5502a7071415b0ceac48b80136bbd774cae"
+  },
+  "src/phase2b/__pycache__/fidelity.cpython-313.pyc": {
+    "bytes": 10472,
+    "sha256": "e858902b2bd91523a9b92e64f5c228f1bc8308b65ada723d1466c9b5b1e0f589"
+  },
+  "src/phase2b/__pycache__/inference.cpython-313.pyc": {
+    "bytes": 5792,
+    "sha256": "5dc6215daa8ae3cff54fe5eb04506d233e4fa215332ee22ffc1b59cf747cf2f7"
+  },
+  "src/phase2b/__pycache__/io_utils.cpython-313.pyc": {
+    "bytes": 3112,
+    "sha256": "4622c01c5dc19c11a9b2dd0ed1e5e7b8aa5159028a8791ca827f82a4ed955b89"
+  },
+  "src/phase2b/__pycache__/memory.cpython-313.pyc": {
+    "bytes": 2872,
+    "sha256": "9e1451b69dcfeb029b61bdc2165c0725f82865b9b28e6eebbbada6e8d0fd0752"
+  },
+  "src/phase2b/__pycache__/metrics.cpython-313.pyc": {
+    "bytes": 5250,
+    "sha256": "ecf41769031d7fed72d8fa86a70210eec1e188be20d6cf505aee7715dc14cb5a"
+  },
+  "src/phase2b/__pycache__/packing.cpython-313.pyc": {
+    "bytes": 9936,
+    "sha256": "aad7816a9c0fcdad615960fc19d3d63b77db5d9c6f7a42d3b41fb8d9efbb32b2"
+  },
+  "src/phase2b/__pycache__/profile_freeze.cpython-313.pyc": {
+    "bytes": 6304,
+    "sha256": "8ce692de3d041970ac1f4a939cf1ac4f90dd9daeac724f7dd7085617b5614607"
+  },
+  "src/phase2b/__pycache__/report.cpython-313.pyc": {
+    "bytes": 13711,
+    "sha256": "1353dce86132cd4a181284459588cf110af3f74920949f52632e5ac07e6f672a"
+  },
+  "src/phase2b/__pycache__/runner.cpython-313.pyc": {
+    "bytes": 8185,
+    "sha256": "5785a4f0618aa49d1a9aa194b8ad24dd89ae4fb4c47b7dce6c9f68211be5e562"
+  },
+  "src/phase2b/__pycache__/sampling.cpython-313.pyc": {
+    "bytes": 2376,
+    "sha256": "7064b9d381a1d39486c78407bc326d604ef06ac9339721ddf557e5026eb6eac5"
+  },
+  "src/phase2b/checkpoints.py": {
+    "bytes": 1755,
+    "sha256": "21f80e0928b01aa121d637de29ec6a6b94658c3ffa76f4ca0131697d01eafb00"
+  },
+  "src/phase2b/ckks.py": {
+    "bytes": 2854,
+    "sha256": "6c7b67a7039456c782b8924e37a18a3e4de7ccbef503fad044c3a06d1def6800"
+  },
+  "src/phase2b/config.py": {
+    "bytes": 5053,
+    "sha256": "db62a91682300f7c662d814e71c3bf917229614a8b60645424f4dbfdd34594d2"
+  },
+  "src/phase2b/context_validation.py": {
+    "bytes": 3799,
+    "sha256": "3105ad52ae4a81a3490d6cca173e12aa7421b2315532426dcc06ec3744e500fb"
+  },
+  "src/phase2b/data.py": {
+    "bytes": 5484,
+    "sha256": "0a26f8dc8a96fa49ddd460bbc1e95906cea5a0b3642635db988e0d667a269cd3"
+  },
+  "src/phase2b/fidelity.py": {
+    "bytes": 9284,
+    "sha256": "f0605371003f321c21dc709e6fb7db5b2d28ffb0ec36ecb6e5401895083b180e"
+  },
+  "src/phase2b/inference.py": {
+    "bytes": 3686,
+    "sha256": "aa1322e4675936e20ae9f547084cbc21c78eb58bc021d81f28e6a7f8349bd330"
+  },
+  "src/phase2b/io_utils.py": {
+    "bytes": 1479,
+    "sha256": "2a4152fad4d77f8b4b147e3f07dac1278bfd25ca2f0ab49ad3750ed0e4186c81"
+  },
+  "src/phase2b/memory.py": {
+    "bytes": 1129,
+    "sha256": "60e395af04a01ced7fe1651993ed29e4d2ee838cdd9cf95e30e7e9dced7e49e3"
+  },
+  "src/phase2b/metrics.py": {
+    "bytes": 3456,
+    "sha256": "1e52008a1736553467214f1cb6cb519e9f62b4f763904e9e42d9dd18d0562ae4"
+  },
+  "src/phase2b/packing.py": {
+    "bytes": 8585,
+    "sha256": "f4fdb3beafa6ef272aceb219b8f1ff0408e2518e5b92d53d616c0537b575b2ae"
+  },
+  "src/phase2b/profile_freeze.py": {
+    "bytes": 5291,
+    "sha256": "bacaa8e12fca662205fb6a47db4a241f6820b369021d8e8e4e6c0154039aa97e"
+  },
+  "src/phase2b/report.py": {
+    "bytes": 12456,
+    "sha256": "2c2695547888a7783ce596dea226df4c774d7bedb568938ffedf6f762c6f5ab6"
+  },
+  "src/phase2b/runner.py": {
+    "bytes": 6515,
+    "sha256": "8f8c8aea12b41948b1da752b71fc41c39248dcf63f65f5e11a788bd12e9b6edf"
+  },
+  "src/phase2b/sampling.py": {
+    "bytes": 1612,
+    "sha256": "120bd491991ec1e76708560a406713086fcaaa19db75ff11741235261800ea3c"
+  }
+}

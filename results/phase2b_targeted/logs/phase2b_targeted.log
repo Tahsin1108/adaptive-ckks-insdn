@@ -1,0 +1,163 @@
+2026-07-23 22:49:27 | INFO | Phase 2B targeted confirmation started.
+2026-07-23 22:49:58 | INFO | Phase 2B targeted confirmation started.
+2026-07-23 22:49:59 | INFO | Profile freeze checkpoint valid; skipping.
+2026-07-23 22:50:20 | INFO | Validating context lin8192_s35_compact
+2026-07-23 22:50:21 | INFO | Validating context lin8192_s40_compact
+2026-07-23 22:50:24 | INFO | Phase 2B targeted confirmation started.
+2026-07-23 22:50:24 | INFO | Profile freeze checkpoint valid; skipping.
+2026-07-23 22:50:24 | INFO | Context validation checkpoint valid; skipping.
+2026-07-23 22:50:39 | INFO | Starting fidelity__L24__lin8192_s35_compact
+2026-07-23 22:50:40 | INFO | L24 / lin8192_s35_compact: 16/256 encrypted samples
+2026-07-23 22:50:41 | INFO | L24 / lin8192_s35_compact: 32/256 encrypted samples
+2026-07-23 22:50:41 | INFO | L24 / lin8192_s35_compact: 48/256 encrypted samples
+2026-07-23 22:50:41 | INFO | L24 / lin8192_s35_compact: 64/256 encrypted samples
+2026-07-23 22:50:42 | INFO | L24 / lin8192_s35_compact: 80/256 encrypted samples
+2026-07-23 22:50:43 | INFO | L24 / lin8192_s35_compact: 96/256 encrypted samples
+2026-07-23 22:50:43 | INFO | L24 / lin8192_s35_compact: 112/256 encrypted samples
+2026-07-23 22:50:44 | INFO | L24 / lin8192_s35_compact: 128/256 encrypted samples
+2026-07-23 22:50:44 | INFO | L24 / lin8192_s35_compact: 144/256 encrypted samples
+2026-07-23 22:50:45 | INFO | L24 / lin8192_s35_compact: 160/256 encrypted samples
+2026-07-23 22:50:46 | INFO | L24 / lin8192_s35_compact: 176/256 encrypted samples
+2026-07-23 22:50:46 | INFO | L24 / lin8192_s35_compact: 192/256 encrypted samples
+2026-07-23 22:50:46 | INFO | L24 / lin8192_s35_compact: 208/256 encrypted samples
+2026-07-23 22:50:47 | INFO | L24 / lin8192_s35_compact: 224/256 encrypted samples
+2026-07-23 22:50:47 | INFO | L24 / lin8192_s35_compact: 240/256 encrypted samples
+2026-07-23 22:50:48 | INFO | L24 / lin8192_s35_compact: 256/256 encrypted samples
+2026-07-23 22:50:48 | INFO | Starting fidelity__L24__lin8192_s40_compact
+2026-07-23 22:50:49 | INFO | L24 / lin8192_s40_compact: 16/256 encrypted samples
+2026-07-23 22:50:49 | INFO | L24 / lin8192_s40_compact: 32/256 encrypted samples
+2026-07-23 22:50:49 | INFO | L24 / lin8192_s40_compact: 48/256 encrypted samples
+2026-07-23 22:50:50 | INFO | L24 / lin8192_s40_compact: 64/256 encrypted samples
+2026-07-23 22:50:50 | INFO | L24 / lin8192_s40_compact: 80/256 encrypted samples
+2026-07-23 22:50:50 | INFO | L24 / lin8192_s40_compact: 96/256 encrypted samples
+2026-07-23 22:50:51 | INFO | L24 / lin8192_s40_compact: 112/256 encrypted samples
+2026-07-23 22:50:51 | INFO | L24 / lin8192_s40_compact: 128/256 encrypted samples
+2026-07-23 22:50:51 | INFO | L24 / lin8192_s40_compact: 144/256 encrypted samples
+2026-07-23 22:50:52 | INFO | L24 / lin8192_s40_compact: 160/256 encrypted samples
+2026-07-23 22:50:52 | INFO | L24 / lin8192_s40_compact: 176/256 encrypted samples
+2026-07-23 22:50:52 | INFO | L24 / lin8192_s40_compact: 192/256 encrypted samples
+2026-07-23 22:50:53 | INFO | L24 / lin8192_s40_compact: 208/256 encrypted samples
+2026-07-23 22:50:53 | INFO | L24 / lin8192_s40_compact: 224/256 encrypted samples
+2026-07-23 22:50:53 | INFO | L24 / lin8192_s40_compact: 240/256 encrypted samples
+2026-07-23 22:50:54 | INFO | L24 / lin8192_s40_compact: 256/256 encrypted samples
+2026-07-23 22:50:54 | INFO | Starting fidelity__L32__lin8192_s35_compact
+2026-07-23 22:50:54 | INFO | L32 / lin8192_s35_compact: 16/256 encrypted samples
+2026-07-23 22:50:55 | INFO | L32 / lin8192_s35_compact: 32/256 encrypted samples
+2026-07-23 22:50:55 | INFO | L32 / lin8192_s35_compact: 48/256 encrypted samples
+2026-07-23 22:50:55 | INFO | L32 / lin8192_s35_compact: 64/256 encrypted samples
+2026-07-23 22:50:56 | INFO | L32 / lin8192_s35_compact: 80/256 encrypted samples
+2026-07-23 22:50:56 | INFO | L32 / lin8192_s35_compact: 96/256 encrypted samples
+2026-07-23 22:50:56 | INFO | L32 / lin8192_s35_compact: 112/256 encrypted samples
+2026-07-23 22:50:57 | INFO | L32 / lin8192_s35_compact: 128/256 encrypted samples
+2026-07-23 22:50:57 | INFO | L32 / lin8192_s35_compact: 144/256 encrypted samples
+2026-07-23 22:50:58 | INFO | L32 / lin8192_s35_compact: 160/256 encrypted samples
+2026-07-23 22:50:58 | INFO | L32 / lin8192_s35_compact: 176/256 encrypted samples
+2026-07-23 22:50:59 | INFO | L32 / lin8192_s35_compact: 192/256 encrypted samples
+2026-07-23 22:50:59 | INFO | L32 / lin8192_s35_compact: 208/256 encrypted samples
+2026-07-23 22:51:00 | INFO | L32 / lin8192_s35_compact: 224/256 encrypted samples
+2026-07-23 22:51:00 | INFO | L32 / lin8192_s35_compact: 240/256 encrypted samples
+2026-07-23 22:51:00 | INFO | L32 / lin8192_s35_compact: 256/256 encrypted samples
+2026-07-23 22:51:01 | INFO | Starting fidelity__L32__lin8192_s40_compact
+2026-07-23 22:51:02 | INFO | L32 / lin8192_s40_compact: 16/256 encrypted samples
+2026-07-23 22:51:02 | INFO | L32 / lin8192_s40_compact: 32/256 encrypted samples
+2026-07-23 22:51:02 | INFO | L32 / lin8192_s40_compact: 48/256 encrypted samples
+2026-07-23 22:51:03 | INFO | L32 / lin8192_s40_compact: 64/256 encrypted samples
+2026-07-23 22:51:03 | INFO | L32 / lin8192_s40_compact: 80/256 encrypted samples
+2026-07-23 22:51:03 | INFO | L32 / lin8192_s40_compact: 96/256 encrypted samples
+2026-07-23 22:51:03 | INFO | L32 / lin8192_s40_compact: 112/256 encrypted samples
+2026-07-23 22:51:04 | INFO | L32 / lin8192_s40_compact: 128/256 encrypted samples
+2026-07-23 22:51:04 | INFO | L32 / lin8192_s40_compact: 144/256 encrypted samples
+2026-07-23 22:51:04 | INFO | L32 / lin8192_s40_compact: 160/256 encrypted samples
+2026-07-23 22:51:04 | INFO | L32 / lin8192_s40_compact: 176/256 encrypted samples
+2026-07-23 22:51:05 | INFO | L32 / lin8192_s40_compact: 192/256 encrypted samples
+2026-07-23 22:51:05 | INFO | L32 / lin8192_s40_compact: 208/256 encrypted samples
+2026-07-23 22:51:05 | INFO | L32 / lin8192_s40_compact: 224/256 encrypted samples
+2026-07-23 22:51:06 | INFO | L32 / lin8192_s40_compact: 240/256 encrypted samples
+2026-07-23 22:51:06 | INFO | L32 / lin8192_s40_compact: 256/256 encrypted samples
+2026-07-23 22:51:08 | INFO | Phase 2B targeted confirmation started.
+2026-07-23 22:51:09 | INFO | Profile freeze checkpoint valid; skipping.
+2026-07-23 22:51:09 | INFO | Context validation checkpoint valid; skipping.
+2026-07-23 22:51:24 | INFO | fidelity__L24__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 22:51:24 | INFO | fidelity__L24__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 22:51:24 | INFO | fidelity__L32__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 22:51:24 | INFO | fidelity__L32__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 22:51:40 | INFO | Starting performance__L24__lin8192_s35_compact__packed_matmul__b8 (1/12)
+2026-07-23 22:52:15 | INFO | Starting performance__L24__lin8192_s40_compact__direct_dot__b1 (2/12)
+2026-07-23 22:52:17 | INFO | Starting performance__L24__lin8192_s35_compact__direct_dot__b1 (3/12)
+2026-07-23 22:52:18 | INFO | Starting performance__L24__lin8192_s40_compact__packed_matmul__b8 (4/12)
+2026-07-23 22:52:53 | INFO | Starting performance__L24__lin8192_s40_compact__packed_matmul__b32 (5/12)
+2026-07-23 22:55:40 | INFO | Starting performance__L32__lin8192_s35_compact__direct_dot__b1 (6/12)
+2026-07-23 22:55:41 | INFO | Starting performance__L32__lin8192_s35_compact__packed_matmul__b32 (7/12)
+2026-07-23 22:59:29 | INFO | Starting performance__L32__lin8192_s40_compact__packed_matmul__b32 (8/12)
+2026-07-23 23:03:18 | INFO | Starting performance__L24__lin8192_s35_compact__packed_matmul__b32 (9/12)
+2026-07-23 23:06:05 | INFO | Starting performance__L32__lin8192_s35_compact__packed_matmul__b8 (10/12)
+2026-07-23 23:06:53 | INFO | Starting performance__L32__lin8192_s40_compact__packed_matmul__b8 (11/12)
+2026-07-23 23:07:40 | INFO | Starting performance__L32__lin8192_s40_compact__direct_dot__b1 (12/12)
+2026-07-23 23:07:44 | INFO | Phase 2B targeted confirmation started.
+2026-07-23 23:07:44 | INFO | Profile freeze checkpoint valid; skipping.
+2026-07-23 23:07:44 | INFO | Context validation checkpoint valid; skipping.
+2026-07-23 23:08:00 | INFO | fidelity__L24__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 23:08:00 | INFO | fidelity__L24__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 23:08:00 | INFO | fidelity__L32__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 23:08:00 | INFO | fidelity__L32__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 23:08:15 | INFO | performance__L24__lin8192_s35_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:08:15 | INFO | performance__L24__lin8192_s40_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:08:15 | INFO | performance__L24__lin8192_s35_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:08:15 | INFO | performance__L24__lin8192_s40_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:08:15 | INFO | performance__L24__lin8192_s40_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:08:16 | INFO | performance__L32__lin8192_s35_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:08:16 | INFO | performance__L32__lin8192_s35_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:08:16 | INFO | performance__L32__lin8192_s40_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:08:16 | INFO | performance__L24__lin8192_s35_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:08:16 | INFO | performance__L32__lin8192_s35_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:08:16 | INFO | performance__L32__lin8192_s40_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:08:16 | INFO | performance__L32__lin8192_s40_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:08:16 | INFO | Starting fresh-process memory__L24__lin8192_s35_compact__direct_dot__b1 (1/12)
+2026-07-23 23:08:35 | INFO | Starting fresh-process memory__L24__lin8192_s35_compact__packed_matmul__b8 (2/12)
+2026-07-23 23:08:57 | INFO | Starting fresh-process memory__L24__lin8192_s35_compact__packed_matmul__b32 (3/12)
+2026-07-23 23:09:34 | INFO | Starting fresh-process memory__L24__lin8192_s40_compact__direct_dot__b1 (4/12)
+2026-07-23 23:09:53 | INFO | Starting fresh-process memory__L24__lin8192_s40_compact__packed_matmul__b8 (5/12)
+2026-07-23 23:10:16 | INFO | Starting fresh-process memory__L24__lin8192_s40_compact__packed_matmul__b32 (6/12)
+2026-07-23 23:10:53 | INFO | Starting fresh-process memory__L32__lin8192_s35_compact__direct_dot__b1 (7/12)
+2026-07-23 23:11:13 | INFO | Starting fresh-process memory__L32__lin8192_s35_compact__packed_matmul__b8 (8/12)
+2026-07-23 23:11:36 | INFO | Starting fresh-process memory__L32__lin8192_s35_compact__packed_matmul__b32 (9/12)
+2026-07-23 23:12:20 | INFO | Starting fresh-process memory__L32__lin8192_s40_compact__direct_dot__b1 (10/12)
+2026-07-23 23:12:39 | INFO | Starting fresh-process memory__L32__lin8192_s40_compact__packed_matmul__b8 (11/12)
+2026-07-23 23:13:04 | INFO | Starting fresh-process memory__L32__lin8192_s40_compact__packed_matmul__b32 (12/12)
+2026-07-23 23:14:33 | INFO | Targeted confirmation finished: READY_FOR_PHASE2C_LINEAR
+2026-07-23 23:14:33 | INFO | Evaluation bundle: /content/drive/MyDrive/Adaptive_CKKS_InSDN_Phase2B_Targeted_Evaluation.zip
+2026-07-23 23:14:33 | INFO | Final evaluation bundle refreshed: /content/drive/MyDrive/Adaptive_CKKS_InSDN_Phase2B_Targeted_Evaluation.zip
+2026-07-23 23:14:36 | INFO | Phase 2B targeted confirmation started.
+2026-07-23 23:14:36 | INFO | Profile freeze checkpoint valid; skipping.
+2026-07-23 23:14:36 | INFO | Context validation checkpoint valid; skipping.
+2026-07-23 23:14:52 | INFO | fidelity__L24__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 23:14:52 | INFO | fidelity__L24__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 23:14:52 | INFO | fidelity__L32__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 23:14:52 | INFO | fidelity__L32__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 23:15:08 | INFO | performance__L24__lin8192_s35_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:15:08 | INFO | performance__L24__lin8192_s40_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:15:08 | INFO | performance__L24__lin8192_s35_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:15:08 | INFO | performance__L24__lin8192_s40_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:15:08 | INFO | performance__L24__lin8192_s40_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | performance__L32__lin8192_s35_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | performance__L32__lin8192_s35_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | performance__L32__lin8192_s40_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | performance__L24__lin8192_s35_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | performance__L32__lin8192_s35_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | performance__L32__lin8192_s40_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | performance__L32__lin8192_s40_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L24__lin8192_s35_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L24__lin8192_s35_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L24__lin8192_s35_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L24__lin8192_s40_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L24__lin8192_s40_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L24__lin8192_s40_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L32__lin8192_s35_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L32__lin8192_s35_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L32__lin8192_s35_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L32__lin8192_s40_compact__direct_dot__b1 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L32__lin8192_s40_compact__packed_matmul__b8 checkpoint valid; skipping.
+2026-07-23 23:15:09 | INFO | memory__L32__lin8192_s40_compact__packed_matmul__b32 checkpoint valid; skipping.
+2026-07-23 23:15:54 | INFO | Targeted confirmation finished: READY_FOR_PHASE2C_LINEAR
+2026-07-23 23:15:54 | INFO | Evaluation bundle: /content/drive/MyDrive/Adaptive_CKKS_InSDN_Phase2B_Targeted_Evaluation.zip
+2026-07-23 23:15:54 | INFO | Final evaluation bundle refreshed: /content/drive/MyDrive/Adaptive_CKKS_InSDN_Phase2B_Targeted_Evaluation.zip

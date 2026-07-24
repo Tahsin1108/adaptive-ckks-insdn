@@ -1,0 +1,61 @@
+{
+  "fast_linear": {
+    "model_file": "best_linear_export.npz",
+    "feature_count": 32,
+    "estimated_multiplicative_depth": 1,
+    "candidate_poly_modulus_degree": 8192,
+    "candidate_coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      60
+    ],
+    "candidate_scales": [
+      1073741824,
+      1099511627776
+    ],
+    "candidate_packing_batches": [
+      1,
+      8,
+      16,
+      32,
+      64
+    ]
+  },
+  "accurate_square_mlp": {
+    "model_file": "best_square_mlp_export.npz",
+    "feature_count": 16,
+    "hidden_width": 16,
+    "estimated_multiplicative_depth": 3,
+    "candidate_poly_modulus_degree": 16384,
+    "candidate_coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      40,
+      60
+    ],
+    "candidate_scale": 1099511627776,
+    "candidate_packing_batches": [
+      1,
+      8,
+      16,
+      32
+    ]
+  },
+  "decision_variables": [
+    "p95_inference_latency",
+    "queue_utilization",
+    "flow_arrival_rate",
+    "memory_utilization",
+    "recent_attack_rate",
+    "uncertain_prediction_fraction"
+  ],
+  "invariants": [
+    "minimum_128_bit_security_after_library_validation",
+    "no_profile_change_mid_batch",
+    "no_bootstrapping_in_phase1",
+    "fixed_preapproved_key_contexts",
+    "bounded_threshold_range"
+  ]
+}

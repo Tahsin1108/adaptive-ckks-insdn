@@ -1,0 +1,51 @@
+{
+  "started_at_unix": 1784835898.9011989,
+  "finished_at_unix": 1784835901.680101,
+  "completed_sections": [
+    {
+      "section": "section_01_setup",
+      "result": {
+        "status": "skipped",
+        "output": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/01_setup/environment.json"
+      }
+    },
+    {
+      "section": "section_02_audit",
+      "result": {
+        "status": "skipped",
+        "cleaned_dataset": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/shared/cleaned_dataset.parquet"
+      }
+    },
+    {
+      "section": "section_03_preprocessing",
+      "result": {
+        "status": "skipped",
+        "arrays": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/shared/processed_arrays.npz"
+      }
+    },
+    {
+      "section": "section_04_linear",
+      "result": {
+        "status": "skipped",
+        "best_result": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/04_linear/best_linear_result.json"
+      }
+    },
+    {
+      "section": "section_05_neural",
+      "result": {
+        "status": "skipped",
+        "sweep": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/05_neural/neural_sweep.csv"
+      }
+    },
+    {
+      "section": "section_06_export",
+      "result": {
+        "status": "completed",
+        "phase1_status": "READY_FOR_PHASE_2",
+        "phase1_gate": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/06_export/phase1_gate.json"
+      }
+    }
+  ],
+  "project_root": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results",
+  "phase1_gate": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/06_export/phase1_gate.json"
+}

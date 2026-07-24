@@ -1,0 +1,60 @@
+{
+  "recommended_replay_policy": "ADAPTIVE_FULL_DUAL_CONTEXT",
+  "operational_states": {
+    "NORMAL": {
+      "model_id": "L32",
+      "context_id": "lin8192_s40_compact",
+      "threshold_policy": "target_fpr_1pct",
+      "kernel": "direct_dot"
+    },
+    "ELEVATED_THREAT_DUAL_CONTEXT": {
+      "model_id": "L32",
+      "context_id": "lin8192_s35_compact",
+      "threshold_policy": "target_fpr_2pct",
+      "kernel": "direct_dot"
+    },
+    "ELEVATED_THREAT_SINGLE_CONTEXT": {
+      "model_id": "L32",
+      "context_id": "lin8192_s40_compact",
+      "threshold_policy": "target_fpr_2pct",
+      "kernel": "direct_dot"
+    },
+    "TELEMETRY_FALLBACK": {
+      "model_id": "L24",
+      "context_id": "lin8192_s35_compact",
+      "threshold_policy": "target_fpr_2pct",
+      "kernel": "direct_dot"
+    },
+    "COMMUNICATION_PRESSURE_MODERATE": {
+      "kernel": "packed_matmul",
+      "batch_size": 8,
+      "restriction": "Only non-urgent, strict-mode flows with relaxed deadlines and measured arrival rate within packed service capacity."
+    },
+    "COMMUNICATION_PRESSURE_SEVERE": {
+      "kernel": "packed_matmul",
+      "batch_size": 32,
+      "restriction": "Only delay-tolerant, low-arrival-rate intervals. Flush on timeout or deadline guard."
+    }
+  },
+  "controller_parameters": {
+    "tick_seconds": 1.0,
+    "arrival_window_seconds": 3.0,
+    "threat_window_seconds": 5.0,
+    "latency_window_seconds": 5.0,
+    "threat_enter_rate": 0.12,
+    "threat_exit_rate": 0.06,
+    "confirmations_required": 2,
+    "minimum_dwell_seconds": 3.0,
+    "batch8_pressure_enter": 0.65,
+    "batch32_pressure_enter": 0.9,
+    "batch8_max_arrival_rate": 3.0,
+    "batch32_max_arrival_rate": 2.0,
+    "batch8_min_deadline_seconds": 6.0,
+    "batch32_min_deadline_seconds": 20.0,
+    "batch8_max_wait_seconds": 1.0,
+    "batch32_max_wait_seconds": 4.0,
+    "backlog_direct_threshold_seconds": 0.5,
+    "recent_urgent_ratio_for_direct": 0.2
+  },
+  "scope_note": "These policies were evaluated through measured workload replay. Phase 3 must validate them in the Mininet/Ryu/Open vSwitch path."
+}

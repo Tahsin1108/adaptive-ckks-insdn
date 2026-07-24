@@ -1,0 +1,19 @@
+{
+  "status": "READY_FOR_PHASE3_SDN",
+  "preset": "full",
+  "expected_runs": 330,
+  "completed_runs": 330,
+  "adaptive_runs_complete": true,
+  "recommended_policy": "ADAPTIVE_FULL_DUAL_CONTEXT",
+  "methodology_scope": "Synthetic arrival scenarios replay actual InSDN test flows using measured Phase2B CKKS error, latency, and communication distributions.",
+  "next_phase": [
+    "Integrate the selected controller with Ryu and Open vSwitch.",
+    "Collect flow statistics in Mininet.",
+    "Encrypt selected features at the data-owner boundary.",
+    "Run the selected CKKS profile at the inference service.",
+    "Decrypt only the output logit at the key owner.",
+    "Install rate-limit, drop, or quarantine OpenFlow actions.",
+    "Measure complete packet/flow observation-to-mitigation latency."
+  ],
+  "evaluation_bundle": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Phase2C_Evaluation.zip"
+}

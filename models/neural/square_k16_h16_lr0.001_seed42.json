@@ -1,0 +1,24 @@
+{
+  "activation": "square",
+  "hidden_dim": 16,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "best_epoch": 39,
+  "train_seconds": 301.9652529189998,
+  "threshold_macro_f1": 0.37319946996943737,
+  "threshold_target_fpr": 0.7773279547691345,
+  "validation_metrics": {
+    "threshold": 0.37319946996943737,
+    "accuracy": 0.8526475694444444,
+    "balanced_accuracy": 0.8323296440972223,
+    "macro_f1": 0.7940948920747166,
+    "weighted_f1": 0.8599755897571646,
+    "precision_attack": 0.945030878203737,
+    "recall_attack": 0.8661928530092593,
+    "mcc": 0.6011550701880792,
+    "fpr": 0.20153356481481483,
+    "fnr": 0.13380714699074073,
+    "roc_auc": 0.8891767572473596,
+    "pr_auc": 0.9716059866499567
+  }
+}

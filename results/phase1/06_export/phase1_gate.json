@@ -1,0 +1,44 @@
+{
+  "status": "READY_FOR_PHASE_2",
+  "linear_export_max_abs_logit_error": 3.552713678800501e-14,
+  "square_export_max_abs_logit_error": 8.443681200454023e-06,
+  "best_linear_model": {
+    "threshold": 0.6030630838196347,
+    "accuracy": 0.9944420321320018,
+    "balanced_accuracy": 0.9898949173315335,
+    "macro_f1": 0.991046337402991,
+    "weighted_f1": 0.994435487829854,
+    "precision_attack": 0.995828857858933,
+    "recall_attack": 0.9972928394707591,
+    "mcc": 0.982099895897353,
+    "fpr": 0.017503004807692308,
+    "fnr": 0.0027071605292409194,
+    "roc_auc": 0.998843116985312,
+    "pr_auc": 0.9995204340148414
+  },
+  "best_square_model_key": "square_k16_h16_lr0.001_seed42",
+  "ckks_smoke_test": {
+    "requested": false,
+    "completed": false,
+    "profile": {
+      "poly_modulus_degree": 8192,
+      "coeff_mod_bit_sizes": [
+        60,
+        40,
+        40,
+        60
+      ],
+      "global_scale": 1099511627776,
+      "security_note": "Validate with the installed SEAL/TenSEAL version."
+    }
+  },
+  "next_phase": [
+    "Validate every CKKS context at 128-bit security.",
+    "Implement fixed encrypted linear inference.",
+    "Implement fixed encrypted square-MLP inference.",
+    "Benchmark scale, modulus chain, packing, latency, memory, and ciphertext size.",
+    "Measure plaintext-versus-encrypted prediction fidelity.",
+    "Implement the adaptive controller.",
+    "Integrate Ryu, Open vSwitch, and Mininet."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "platform": "linux",
+  "numpy": "2.0.2",
+  "pandas": "2.2.2",
+  "scikit_learn": "1.6.1",
+  "scipy": "1.16.3",
+  "cpu_count": 2,
+  "config": {
+    "phase1_root": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results",
+    "output_root": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2C_Adaptive",
+    "preset": "full",
+    "seeds": [
+      42,
+      52,
+      62,
+      72,
+      82
+    ],
+    "scenario_ids": [
+      "steady_normal",
+      "threat_burst",
+      "overload",
+      "communication_pressure",
+      "telemetry_loss",
+      "mixed"
+    ],
+    "policies": [
+      "STATIC_L32_STRICT_DIRECT",
+      "STATIC_L32_HIGH_S40_DIRECT",
+      "STATIC_L32_HIGH_S35_DIRECT",
+      "STATIC_L24_BALANCED_DIRECT",
+      "STATIC_L32_STRICT_BATCH8",
+      "STATIC_L32_STRICT_BATCH32",
+      "ADAPTIVE_FULL_DUAL_CONTEXT",
+      "ADAPTIVE_SINGLE_CONTEXT",
+      "ADAPTIVE_NO_HYSTERESIS",
+      "ADAPTIVE_NO_PACKING",
+      "ADAPTIVE_FIXED_THRESHOLD"
+    ],
+    "save_all_details": false,
+    "figure_dpi": 1200,
+    "controller": {
+      "tick_seconds": 1.0,
+      "arrival_window_seconds": 3.0,
+      "threat_window_seconds": 5.0,
+      "latency_window_seconds": 5.0,
+      "threat_enter_rate": 0.12,
+      "threat_exit_rate": 0.06,
+      "confirmations_required": 2,
+      "minimum_dwell_seconds": 3.0,
+      "batch8_pressure_enter": 0.65,
+      "batch32_pressure_enter": 0.9,
+      "batch8_max_arrival_rate": 3.0,
+      "batch32_max_arrival_rate": 2.0,
+      "batch8_min_deadline_seconds": 6.0,
+      "batch32_min_deadline_seconds": 20.0,
+      "batch8_max_wait_seconds": 1.0,
+      "batch32_max_wait_seconds": 4.0,
+      "backlog_direct_threshold_seconds": 0.5,
+      "recent_urgent_ratio_for_direct": 0.2
+    }
+  },
+  "methodology_note": "This phase uses measured workload replay, not live SDN traffic. Synthetic scenario timestamps are explicitly separated from source-derived InSDN and Phase2B evidence."
+}

@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "model_id": "L32",
+  "context_id": "lin8192_s35_compact",
+  "kernel": "packed_matmul",
+  "batch_size": 8,
+  "rss_before_data_bytes": 213467136,
+  "rss_after_data_bytes": 261980160,
+  "rss_after_context_bytes": 321884160,
+  "peak_operation_rss_bytes": 325107712,
+  "operation_peak_delta_from_context_bytes": 3223552,
+  "full_process_peak_increment_bytes": 111640576,
+  "input_ciphertext_bytes": 216553,
+  "output_ciphertext_bytes": 123554,
+  "context_metadata": {
+    "context_id": "lin8192_s35_compact",
+    "poly_modulus_degree": 8192,
+    "coeff_mod_bit_sizes": [
+      55,
+      35,
+      55
+    ],
+    "scale_bits": 35,
+    "purpose": "Reduced-precision compact linear context.",
+    "slot_count": 4096,
+    "total_modulus_bits": 145,
+    "max_total_modulus_bits_128_reference": 218,
+    "precheck_total_bits_within_reference": true,
+    "accepted_by_tenseal_default_security": true,
+    "context_and_galois_key_seconds": 0.16124742699958006,
+    "secret_context_bytes": 505740,
+    "public_evaluation_context_bytes": 17099989
+  }
+}

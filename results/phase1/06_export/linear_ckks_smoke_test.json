@@ -1,0 +1,15 @@
+{
+  "requested": false,
+  "completed": false,
+  "profile": {
+    "poly_modulus_degree": 8192,
+    "coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      60
+    ],
+    "global_scale": 1099511627776,
+    "security_note": "Validate with the installed SEAL/TenSEAL version."
+  }
+}

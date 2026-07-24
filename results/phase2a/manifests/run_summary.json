@@ -1,0 +1,51 @@
+{
+  "started_at_unix": 1784841131.8256059,
+  "finished_at_unix": 1784841148.882907,
+  "completed": {
+    "port_ablation": {
+      "linear_results": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/01_port_ablation/port_ablation_linear_all.csv",
+      "variants": [
+        "original",
+        "no_src_port",
+        "no_dst_port",
+        "no_ports",
+        "no_ports_protocol"
+      ],
+      "square_ablation_included": false
+    },
+    "grouped_validation": {
+      "results": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/02_grouped_split_validation/grouped_validation_all.csv",
+      "rankings": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/02_grouped_split_validation/feature_rankings_all.csv",
+      "split_seeds": [
+        42,
+        52,
+        62,
+        72,
+        82
+      ]
+    },
+    "report": {
+      "status": "READY_FOR_PHASE2B",
+      "port_ablation_variants_completed": 5,
+      "grouped_split_seeds_completed": 5,
+      "required_grouped_split_seeds": 5,
+      "square_port_ablation_included": false,
+      "key_outputs": {
+        "port_ablation_summary": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/tables/port_ablation_summary.csv",
+        "grouped_validation_summary": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/tables/grouped_validation_summary.csv",
+        "feature_stability": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/tables/feature_stability.csv",
+        "feature_jaccard_matrix": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/tables/feature_jaccard_matrix.csv",
+        "statistical_tests": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/03_statistics/paired_statistical_tests.json"
+      },
+      "next_phase": [
+        "Freeze accepted feature profiles.",
+        "Implement fixed CKKS-L24 inference.",
+        "Implement fixed CKKS-L32 inference.",
+        "Implement CKKS square-MLP inference.",
+        "Benchmark scales, modulus chains, packing, latency, memory, and ciphertext size.",
+        "Measure encrypted-versus-plaintext prediction fidelity."
+      ]
+    }
+  },
+  "gate": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/phase2a_gate.json"
+}

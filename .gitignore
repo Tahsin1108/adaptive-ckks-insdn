@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.key
+*.secret
+*.token
+# Raw dataset is not redistributed
+data/raw/
+Normal_data.csv
+OVS.csv
+metasploitable-2.csv
+# Runtime checkpoints and temporary outputs
+checkpoints/
+*.tmp

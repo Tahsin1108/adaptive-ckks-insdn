@@ -1,0 +1,60 @@
+{
+  "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+  "numpy": "2.0.2",
+  "pandas": "2.2.2",
+  "scikit_learn": "1.6.1",
+  "scipy": "1.16.3",
+  "config": {
+    "phase1_root": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results",
+    "output_root": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS",
+    "split_seeds": [
+      42,
+      52,
+      62,
+      72,
+      82
+    ],
+    "feature_counts": [
+      24,
+      32
+    ],
+    "c_values": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "threshold_targets": [
+      0.01,
+      0.02
+    ],
+    "include_square_ablation": false,
+    "square_variants": [
+      "original",
+      "no_ports",
+      "no_ports_protocol"
+    ],
+    "square_seeds": [
+      42,
+      52,
+      62
+    ],
+    "square_feature_count": 16,
+    "square_hidden_width": 16,
+    "square_learning_rate": 0.001,
+    "max_epochs": 35,
+    "patience": 6,
+    "train_batch_size": 2048,
+    "inference_batch_size": 8192,
+    "min_numeric_parse_fraction": 0.95,
+    "max_missing_fraction": 0.5,
+    "near_constant_variance": 1e-12,
+    "correlation_threshold": 0.995,
+    "mi_sample_size": 100000,
+    "figure_dpi": 1200,
+    "split_block_size": 512
+  },
+  "torch": "2.11.0+cu128",
+  "cuda_available": true,
+  "cuda_device": "Tesla T4"
+}

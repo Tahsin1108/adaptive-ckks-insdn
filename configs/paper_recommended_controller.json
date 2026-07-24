@@ -1,0 +1,27 @@
+{
+  "scope": "workload-replay evaluation; no live SDN/OpenFlow deployment was performed",
+  "default_real_time_profile": {
+    "model": "L32",
+    "context": "lin8192_s40_compact",
+    "threshold_policy": "target_fpr_1pct",
+    "kernel": "direct_dot"
+  },
+  "elevated_threat_profile": {
+    "model": "L32",
+    "context": "lin8192_s40_compact",
+    "threshold_policy": "target_fpr_2pct",
+    "kernel": "direct_dot"
+  },
+  "partial_telemetry_fallback": {
+    "model": "L24",
+    "context": "lin8192_s35_compact",
+    "threshold_policy": "target_fpr_2pct",
+    "kernel": "direct_dot"
+  },
+  "packing": {
+    "default_enabled": false,
+    "reason": "Phase 2B/2C measured large latency and deadline penalties; retain only for explicitly delay-tolerant communication-constrained processing"
+  },
+  "operational_replay_variant": "ADAPTIVE_NO_PACKING",
+  "note": "The generated Phase 2C gate recommends ADAPTIVE_FULL_DUAL_CONTEXT from a restricted candidate comparison. The paper should report the full ablation and avoid claiming universal superiority."
+}

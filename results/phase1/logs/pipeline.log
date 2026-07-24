@@ -1,0 +1,47 @@
+2026-07-23 16:22:25,378 | INFO | Starting section_01_setup
+2026-07-23 16:22:25,464 | INFO | Starting section_02_audit
+2026-07-23 16:22:31,408 | INFO | Loading /content/drive/MyDrive/Adaptive_CKKS_InSDN_Colab/datasets/InSDN_DatasetCSV/Normal_data.csv
+2026-07-23 16:22:32,349 | INFO | Loading /content/drive/MyDrive/Adaptive_CKKS_InSDN_Colab/datasets/InSDN_DatasetCSV/OVS.csv
+2026-07-23 16:22:34,323 | INFO | Loading /content/drive/MyDrive/Adaptive_CKKS_InSDN_Colab/datasets/InSDN_DatasetCSV/metasploitable-2.csv
+2026-07-23 16:22:40,723 | INFO | Stopping after section_02_audit
+2026-07-23 16:22:40,891 | INFO | Pipeline finished.
+2026-07-23 16:25:15,771 | INFO | Starting section_01_setup
+2026-07-23 16:25:15,790 | INFO | section_01_setup checkpoint valid; skipping.
+2026-07-23 16:25:15,790 | INFO | Starting section_02_audit
+2026-07-23 16:25:16,334 | INFO | section_02_audit checkpoint valid; skipping.
+2026-07-23 16:25:16,335 | INFO | Starting section_03_preprocessing
+2026-07-23 16:25:58,745 | INFO | Stopping after section_03_preprocessing
+2026-07-23 16:25:58,995 | INFO | Pipeline finished.
+2026-07-23 16:26:34,594 | INFO | Starting section_01_setup
+2026-07-23 16:26:34,600 | INFO | section_01_setup checkpoint valid; skipping.
+2026-07-23 16:26:34,600 | INFO | Starting section_02_audit
+2026-07-23 16:26:35,198 | INFO | section_02_audit checkpoint valid; skipping.
+2026-07-23 16:26:35,198 | INFO | Starting section_03_preprocessing
+2026-07-23 16:26:35,317 | INFO | section_03_preprocessing checkpoint valid; skipping.
+2026-07-23 16:26:35,318 | INFO | Starting section_04_linear
+2026-07-23 16:36:06,680 | INFO | Stopping after section_04_linear
+2026-07-23 16:36:06,961 | INFO | Pipeline finished.
+2026-07-23 16:39:12,981 | INFO | Starting section_01_setup
+2026-07-23 16:39:12,987 | INFO | section_01_setup checkpoint valid; skipping.
+2026-07-23 16:39:12,987 | INFO | Starting section_02_audit
+2026-07-23 16:39:13,539 | INFO | section_02_audit checkpoint valid; skipping.
+2026-07-23 16:39:13,540 | INFO | Starting section_03_preprocessing
+2026-07-23 16:39:13,658 | INFO | section_03_preprocessing checkpoint valid; skipping.
+2026-07-23 16:39:13,658 | INFO | Starting section_04_linear
+2026-07-23 16:39:13,693 | INFO | section_04_linear checkpoint valid; skipping.
+2026-07-23 16:39:13,693 | INFO | Starting section_05_neural
+2026-07-23 16:39:13,918 | INFO | Neural training device: cuda
+2026-07-23 19:38:43,354 | INFO | Stopping after section_05_neural
+2026-07-23 19:38:44,722 | INFO | Pipeline finished.
+2026-07-23 19:44:58,901 | INFO | Starting section_01_setup
+2026-07-23 19:44:58,905 | INFO | section_01_setup checkpoint valid; skipping.
+2026-07-23 19:44:58,905 | INFO | Starting section_02_audit
+2026-07-23 19:44:59,513 | INFO | section_02_audit checkpoint valid; skipping.
+2026-07-23 19:44:59,513 | INFO | Starting section_03_preprocessing
+2026-07-23 19:44:59,658 | INFO | section_03_preprocessing checkpoint valid; skipping.
+2026-07-23 19:44:59,658 | INFO | Starting section_04_linear
+2026-07-23 19:44:59,696 | INFO | section_04_linear checkpoint valid; skipping.
+2026-07-23 19:44:59,696 | INFO | Starting section_05_neural
+2026-07-23 19:44:59,737 | INFO | section_05_neural checkpoint valid; skipping.
+2026-07-23 19:44:59,737 | INFO | Starting section_06_export
+2026-07-23 19:45:01,693 | INFO | Pipeline finished.

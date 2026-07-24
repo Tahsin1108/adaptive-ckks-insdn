@@ -1,0 +1,24 @@
+{
+  "activation": "relu",
+  "hidden_dim": 8,
+  "learning_rate": 0.001,
+  "seed": 62,
+  "best_epoch": 40,
+  "train_seconds": 304.8985269720006,
+  "threshold_macro_f1": 0.35542099649567266,
+  "threshold_target_fpr": 0.6860967874526978,
+  "validation_metrics": {
+    "threshold": 0.35542099649567266,
+    "accuracy": 0.84765625,
+    "balanced_accuracy": 0.8217230902777778,
+    "macro_f1": 0.7861631212188265,
+    "weighted_f1": 0.8549658794558316,
+    "precision_attack": 0.9398310080565927,
+    "recall_attack": 0.8649450231481481,
+    "mcc": 0.584072001818838,
+    "fpr": 0.2214988425925926,
+    "fnr": 0.13505497685185186,
+    "roc_auc": 0.8804561990442263,
+    "pr_auc": 0.9690503459746631
+  }
+}

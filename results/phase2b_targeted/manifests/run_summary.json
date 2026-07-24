@@ -1,0 +1,55 @@
+{
+  "started_at_unix": 1784848476.6851954,
+  "finished_at_unix": 1784848554.8478758,
+  "completed": {
+    "profile_freeze": {
+      "status": "skipped",
+      "profiles": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2B_Targeted/01_profiles/frozen_profiles.json"
+    },
+    "context_validation": {
+      "status": "skipped",
+      "results": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2B_Targeted/02_context_validation/context_validation.csv"
+    },
+    "fidelity": {
+      "status": "completed",
+      "combined": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2B_Targeted/03_fidelity/fidelity_all.csv",
+      "combinations": 4
+    },
+    "performance": {
+      "status": "completed",
+      "combined": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2B_Targeted/04_performance/performance_all.csv",
+      "combinations": 12
+    },
+    "memory": {
+      "status": "completed",
+      "combined": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2B_Targeted/05_memory/memory_all.csv",
+      "combinations": 12
+    },
+    "report": {
+      "status": "READY_FOR_PHASE2C_LINEAR",
+      "fidelity_samples": 256,
+      "benchmark_repeats": 15,
+      "required_profiles_ready": true,
+      "accepted_profiles": [
+        "L24_BALANCED",
+        "L24_BALANCED_S40_COMPARISON",
+        "L32_STRICT",
+        "L32_HIGH_RECALL",
+        "L32_HIGH_RECALL_S35_CANDIDATE"
+      ],
+      "rejected_profiles": [
+        "L32_STRICT_S35_NEGATIVE_CONTROL"
+      ],
+      "final_profiles_file": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2B_Targeted/final_profiles/final_linear_profiles.json",
+      "next_phase": [
+        "Implement Phase 2C adaptive linear CKKS controller.",
+        "Switch among L24 balanced, L32 strict, and L32 high-recall profiles.",
+        "Adapt direct-dot versus packed execution using queue, latency, and communication pressure.",
+        "Measure queue-fill delay in addition to cryptographic execution time.",
+        "Compare static and adaptive policies under replayed workload traces."
+      ],
+      "evaluation_bundle": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Phase2B_Targeted_Evaluation.zip"
+    }
+  },
+  "gate": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2B_Targeted/phase2b_targeted_gate.json"
+}

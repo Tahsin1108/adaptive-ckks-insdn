@@ -1,0 +1,56 @@
+{
+  "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "platform": "linux",
+  "numpy": "2.0.2",
+  "pandas": "2.2.2",
+  "scikit_learn": "1.6.1",
+  "scipy": "1.16.3",
+  "psutil": "5.9.5",
+  "tenseal": "0.3.16",
+  "cpu_count": 2,
+  "config": {
+    "phase1_root": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results",
+    "output_root": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2B_Targeted",
+    "seed": 42,
+    "fidelity_samples": 256,
+    "benchmark_repeats": 15,
+    "warmup_repeats": 3,
+    "batch_sizes": [
+      8,
+      32
+    ],
+    "progress_interval": 16,
+    "agreement_target": 0.999,
+    "max_logit_mae": 0.001,
+    "figure_dpi": 1200,
+    "contexts": {
+      "lin8192_s35_compact": {
+        "context_id": "lin8192_s35_compact",
+        "poly_modulus_degree": 8192,
+        "coeff_mod_bit_sizes": [
+          55,
+          35,
+          55
+        ],
+        "scale_bits": 35,
+        "purpose": "Reduced-precision compact linear context.",
+        "slot_count": 4096,
+        "total_modulus_bits": 145
+      },
+      "lin8192_s40_compact": {
+        "context_id": "lin8192_s40_compact",
+        "poly_modulus_degree": 8192,
+        "coeff_mod_bit_sizes": [
+          60,
+          40,
+          60
+        ],
+        "scale_bits": 40,
+        "purpose": "High-precision compact linear context.",
+        "slot_count": 4096,
+        "total_modulus_bits": 160
+      }
+    }
+  },
+  "security_note": "TenSEAL/Microsoft SEAL default security checks are used. Secret keys are generated in memory and are never saved."
+}

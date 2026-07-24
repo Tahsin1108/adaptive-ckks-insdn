@@ -1,0 +1,163 @@
+{
+  "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+  "numpy": "2.0.2",
+  "pandas": "2.2.2",
+  "scikit_learn": "1.6.1",
+  "scipy": "1.16.3",
+  "psutil": "5.9.5",
+  "tenseal": "0.3.16",
+  "config": {
+    "phase1_root": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results",
+    "output_root": "/content/drive/MyDrive/Adaptive_CKKS_InSDN_Results/Phase2_CKKS/Phase2B",
+    "preset": "quick",
+    "seed": 42,
+    "fidelity_samples": 48,
+    "benchmark_repeats": 3,
+    "warmup_repeats": 1,
+    "linear_batch_sizes": [
+      1,
+      8,
+      32
+    ],
+    "square_batch_sizes": [
+      1,
+      4
+    ],
+    "linear_contexts": [
+      {
+        "context_id": "lin8192_s30_compact",
+        "model_family": "linear",
+        "poly_modulus_degree": 8192,
+        "coeff_mod_bit_sizes": [
+          50,
+          30,
+          50
+        ],
+        "scale_bits": 30,
+        "description": "Compact low-precision linear profile.",
+        "slot_count": 4096,
+        "total_modulus_bits": 130
+      },
+      {
+        "context_id": "lin8192_s35_compact",
+        "model_family": "linear",
+        "poly_modulus_degree": 8192,
+        "coeff_mod_bit_sizes": [
+          55,
+          35,
+          55
+        ],
+        "scale_bits": 35,
+        "description": "Compact medium-precision linear profile.",
+        "slot_count": 4096,
+        "total_modulus_bits": 145
+      },
+      {
+        "context_id": "lin8192_s40_compact",
+        "model_family": "linear",
+        "poly_modulus_degree": 8192,
+        "coeff_mod_bit_sizes": [
+          60,
+          40,
+          60
+        ],
+        "scale_bits": 40,
+        "description": "Compact high-precision linear profile.",
+        "slot_count": 4096,
+        "total_modulus_bits": 160
+      },
+      {
+        "context_id": "lin8192_s40_standard",
+        "model_family": "linear",
+        "poly_modulus_degree": 8192,
+        "coeff_mod_bit_sizes": [
+          60,
+          40,
+          40,
+          60
+        ],
+        "scale_bits": 40,
+        "description": "TenSEAL documentation-style high-precision profile.",
+        "slot_count": 4096,
+        "total_modulus_bits": 200
+      }
+    ],
+    "square_contexts": [
+      {
+        "context_id": "sq8192_s30",
+        "model_family": "square",
+        "poly_modulus_degree": 8192,
+        "coeff_mod_bit_sizes": [
+          50,
+          30,
+          30,
+          30,
+          50
+        ],
+        "scale_bits": 30,
+        "description": "Low-degree square MLP on N=8192.",
+        "slot_count": 4096,
+        "total_modulus_bits": 190
+      },
+      {
+        "context_id": "sq16384_s30",
+        "model_family": "square",
+        "poly_modulus_degree": 16384,
+        "coeff_mod_bit_sizes": [
+          60,
+          30,
+          30,
+          30,
+          30,
+          60
+        ],
+        "scale_bits": 30,
+        "description": "Square MLP at lower precision on N=16384.",
+        "slot_count": 8192,
+        "total_modulus_bits": 240
+      },
+      {
+        "context_id": "sq16384_s35",
+        "model_family": "square",
+        "poly_modulus_degree": 16384,
+        "coeff_mod_bit_sizes": [
+          60,
+          35,
+          35,
+          35,
+          35,
+          60
+        ],
+        "scale_bits": 35,
+        "description": "Square MLP at medium precision on N=16384.",
+        "slot_count": 8192,
+        "total_modulus_bits": 260
+      },
+      {
+        "context_id": "sq16384_s40",
+        "model_family": "square",
+        "poly_modulus_degree": 16384,
+        "coeff_mod_bit_sizes": [
+          60,
+          40,
+          40,
+          40,
+          40,
+          60
+        ],
+        "scale_bits": 40,
+        "description": "Square MLP at high precision on N=16384.",
+        "slot_count": 8192,
+        "total_modulus_bits": 280
+      }
+    ],
+    "linear_agreement_target": 0.999,
+    "square_agreement_target": 0.995,
+    "linear_max_logit_mae": 0.001,
+    "square_max_logit_mae": 0.01,
+    "progress_interval": 8,
+    "figure_dpi": 1200
+  },
+  "security_note": "Contexts are created using TenSEAL/Microsoft SEAL's default security validation. Secret keys are ephemeral and are not written to the results directory."
+}

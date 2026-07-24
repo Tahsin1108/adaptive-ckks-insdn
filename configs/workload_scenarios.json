@@ -1,0 +1,242 @@
+{
+  "steady_normal": {
+    "scenario_id": "steady_normal",
+    "description": "Moderate stable load with low attack prevalence and almost complete telemetry.",
+    "duration_seconds": 60.0,
+    "segments": [
+      {
+        "name": "steady",
+        "duration_seconds": 60.0,
+        "arrival_rate_per_second": 20.0,
+        "attack_probability": 0.05,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.1,
+        "urgent_probability": 0.6,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      }
+    ]
+  },
+  "threat_burst": {
+    "scenario_id": "threat_burst",
+    "description": "Low-threat baseline followed by a high-attack burst and post-burst recovery.",
+    "duration_seconds": 70.0,
+    "segments": [
+      {
+        "name": "baseline",
+        "duration_seconds": 25.0,
+        "arrival_rate_per_second": 20.0,
+        "attack_probability": 0.03,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.15,
+        "urgent_probability": 0.6,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      },
+      {
+        "name": "attack_burst",
+        "duration_seconds": 20.0,
+        "arrival_rate_per_second": 40.0,
+        "attack_probability": 0.5,
+        "telemetry_missing_probability": 0.03,
+        "communication_pressure": 0.25,
+        "urgent_probability": 0.85,
+        "urgent_deadline_seconds": 0.25,
+        "relaxed_deadline_seconds": 1.0
+      },
+      {
+        "name": "recovery",
+        "duration_seconds": 25.0,
+        "arrival_rate_per_second": 20.0,
+        "attack_probability": 0.08,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.15,
+        "urgent_probability": 0.65,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      }
+    ]
+  },
+  "overload": {
+    "scenario_id": "overload",
+    "description": "A load surge that temporarily exceeds measured direct L32 inference capacity.",
+    "duration_seconds": 70.0,
+    "segments": [
+      {
+        "name": "baseline",
+        "duration_seconds": 20.0,
+        "arrival_rate_per_second": 25.0,
+        "attack_probability": 0.05,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.1,
+        "urgent_probability": 0.65,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      },
+      {
+        "name": "overload",
+        "duration_seconds": 25.0,
+        "arrival_rate_per_second": 90.0,
+        "attack_probability": 0.12,
+        "telemetry_missing_probability": 0.03,
+        "communication_pressure": 0.2,
+        "urgent_probability": 0.7,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      },
+      {
+        "name": "recovery",
+        "duration_seconds": 25.0,
+        "arrival_rate_per_second": 35.0,
+        "attack_probability": 0.06,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.1,
+        "urgent_probability": 0.65,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      }
+    ]
+  },
+  "communication_pressure": {
+    "scenario_id": "communication_pressure",
+    "description": "Low arrival rate and relaxed deadlines during a bandwidth-constrained interval where packing may be useful.",
+    "duration_seconds": 80.0,
+    "segments": [
+      {
+        "name": "baseline",
+        "duration_seconds": 15.0,
+        "arrival_rate_per_second": 4.0,
+        "attack_probability": 0.03,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.2,
+        "urgent_probability": 0.2,
+        "urgent_deadline_seconds": 0.5,
+        "relaxed_deadline_seconds": 8.0
+      },
+      {
+        "name": "bandwidth_constrained",
+        "duration_seconds": 50.0,
+        "arrival_rate_per_second": 1.8,
+        "attack_probability": 0.03,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.96,
+        "urgent_probability": 0.03,
+        "urgent_deadline_seconds": 0.5,
+        "relaxed_deadline_seconds": 30.0
+      },
+      {
+        "name": "recovery",
+        "duration_seconds": 15.0,
+        "arrival_rate_per_second": 4.0,
+        "attack_probability": 0.03,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.2,
+        "urgent_probability": 0.2,
+        "urgent_deadline_seconds": 0.5,
+        "relaxed_deadline_seconds": 8.0
+      }
+    ]
+  },
+  "telemetry_loss": {
+    "scenario_id": "telemetry_loss",
+    "description": "A temporary feature-availability disruption requiring the 24-feature fallback.",
+    "duration_seconds": 75.0,
+    "segments": [
+      {
+        "name": "baseline",
+        "duration_seconds": 20.0,
+        "arrival_rate_per_second": 20.0,
+        "attack_probability": 0.07,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.1,
+        "urgent_probability": 0.6,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      },
+      {
+        "name": "telemetry_disruption",
+        "duration_seconds": 35.0,
+        "arrival_rate_per_second": 20.0,
+        "attack_probability": 0.1,
+        "telemetry_missing_probability": 0.45,
+        "communication_pressure": 0.2,
+        "urgent_probability": 0.65,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      },
+      {
+        "name": "recovery",
+        "duration_seconds": 20.0,
+        "arrival_rate_per_second": 20.0,
+        "attack_probability": 0.07,
+        "telemetry_missing_probability": 0.03,
+        "communication_pressure": 0.1,
+        "urgent_probability": 0.6,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      }
+    ]
+  },
+  "mixed": {
+    "scenario_id": "mixed",
+    "description": "Combined communication pressure, attack burst, telemetry loss, and recovery.",
+    "duration_seconds": 110.0,
+    "segments": [
+      {
+        "name": "normal",
+        "duration_seconds": 20.0,
+        "arrival_rate_per_second": 18.0,
+        "attack_probability": 0.04,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.1,
+        "urgent_probability": 0.55,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      },
+      {
+        "name": "communication_pressure",
+        "duration_seconds": 25.0,
+        "arrival_rate_per_second": 1.8,
+        "attack_probability": 0.03,
+        "telemetry_missing_probability": 0.02,
+        "communication_pressure": 0.95,
+        "urgent_probability": 0.03,
+        "urgent_deadline_seconds": 0.5,
+        "relaxed_deadline_seconds": 30.0
+      },
+      {
+        "name": "threat_burst",
+        "duration_seconds": 20.0,
+        "arrival_rate_per_second": 45.0,
+        "attack_probability": 0.55,
+        "telemetry_missing_probability": 0.04,
+        "communication_pressure": 0.25,
+        "urgent_probability": 0.85,
+        "urgent_deadline_seconds": 0.25,
+        "relaxed_deadline_seconds": 1.0
+      },
+      {
+        "name": "telemetry_loss",
+        "duration_seconds": 25.0,
+        "arrival_rate_per_second": 20.0,
+        "attack_probability": 0.1,
+        "telemetry_missing_probability": 0.4,
+        "communication_pressure": 0.2,
+        "urgent_probability": 0.65,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      },
+      {
+        "name": "recovery",
+        "duration_seconds": 20.0,
+        "arrival_rate_per_second": 18.0,
+        "attack_probability": 0.05,
+        "telemetry_missing_probability": 0.03,
+        "communication_pressure": 0.1,
+        "urgent_probability": 0.55,
+        "urgent_deadline_seconds": 0.3,
+        "relaxed_deadline_seconds": 2.0
+      }
+    ]
+  }
+}

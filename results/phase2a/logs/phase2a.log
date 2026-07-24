@@ -1,0 +1,47 @@
+2026-07-23 20:43:46,315 | INFO | Phase 2A port ablation started.
+2026-07-23 20:43:47,996 | INFO | Port ablation original           preprocessing and training started.
+2026-07-23 20:45:30,523 | INFO | Port ablation original           completed.
+2026-07-23 20:45:30,531 | INFO | Port ablation no_src_port        preprocessing and training started.
+2026-07-23 20:47:07,920 | INFO | Port ablation no_src_port        completed.
+2026-07-23 20:47:07,929 | INFO | Port ablation no_dst_port        preprocessing and training started.
+2026-07-23 20:48:48,466 | INFO | Port ablation no_dst_port        completed.
+2026-07-23 20:48:48,475 | INFO | Port ablation no_ports           preprocessing and training started.
+2026-07-23 20:50:25,153 | INFO | Port ablation no_ports           completed.
+2026-07-23 20:50:25,161 | INFO | Port ablation no_ports_protocol  preprocessing and training started.
+2026-07-23 20:52:07,296 | INFO | Port ablation no_ports_protocol  completed.
+2026-07-23 21:02:00,365 | INFO | Phase 2A port ablation started.
+2026-07-23 21:02:01,804 | INFO | Port ablation original           checkpoint valid; skipping.
+2026-07-23 21:02:01,811 | INFO | Port ablation no_src_port        checkpoint valid; skipping.
+2026-07-23 21:02:01,819 | INFO | Port ablation no_dst_port        checkpoint valid; skipping.
+2026-07-23 21:02:01,826 | INFO | Port ablation no_ports           checkpoint valid; skipping.
+2026-07-23 21:02:01,834 | INFO | Port ablation no_ports_protocol  checkpoint valid; skipping.
+2026-07-23 21:02:01,875 | INFO | Phase 2A grouped split validation started.
+2026-07-23 21:02:02,423 | INFO | Grouped split seed 42 preprocessing started.
+2026-07-23 21:02:44,032 | INFO | Grouped split seed 42 linear training started.
+2026-07-23 21:03:49,675 | INFO | Grouped split seed 42 completed.
+2026-07-23 21:03:49,686 | INFO | Grouped split seed 52 preprocessing started.
+2026-07-23 21:04:29,502 | INFO | Grouped split seed 52 linear training started.
+2026-07-23 21:05:38,820 | INFO | Grouped split seed 52 completed.
+2026-07-23 21:05:38,831 | INFO | Grouped split seed 62 preprocessing started.
+2026-07-23 21:06:16,629 | INFO | Grouped split seed 62 linear training started.
+2026-07-23 21:07:25,699 | INFO | Grouped split seed 62 completed.
+2026-07-23 21:07:25,710 | INFO | Grouped split seed 72 preprocessing started.
+2026-07-23 21:08:04,903 | INFO | Grouped split seed 72 linear training started.
+2026-07-23 21:09:11,150 | INFO | Grouped split seed 72 completed.
+2026-07-23 21:09:11,167 | INFO | Grouped split seed 82 preprocessing started.
+2026-07-23 21:09:50,411 | INFO | Grouped split seed 82 linear training started.
+2026-07-23 21:10:55,394 | INFO | Grouped split seed 82 completed.
+2026-07-23 21:12:11,825 | INFO | Phase 2A port ablation started.
+2026-07-23 21:12:12,799 | INFO | Port ablation original           checkpoint valid; skipping.
+2026-07-23 21:12:12,807 | INFO | Port ablation no_src_port        checkpoint valid; skipping.
+2026-07-23 21:12:12,815 | INFO | Port ablation no_dst_port        checkpoint valid; skipping.
+2026-07-23 21:12:12,823 | INFO | Port ablation no_ports           checkpoint valid; skipping.
+2026-07-23 21:12:12,830 | INFO | Port ablation no_ports_protocol  checkpoint valid; skipping.
+2026-07-23 21:12:12,871 | INFO | Phase 2A grouped split validation started.
+2026-07-23 21:12:13,419 | INFO | Grouped split seed 42 checkpoint valid; skipping.
+2026-07-23 21:12:13,432 | INFO | Grouped split seed 52 checkpoint valid; skipping.
+2026-07-23 21:12:13,443 | INFO | Grouped split seed 62 checkpoint valid; skipping.
+2026-07-23 21:12:13,454 | INFO | Grouped split seed 72 checkpoint valid; skipping.
+2026-07-23 21:12:13,465 | INFO | Grouped split seed 82 checkpoint valid; skipping.
+2026-07-23 21:12:13,521 | INFO | Phase 2A report generation started.
+2026-07-23 21:12:28,892 | INFO | Phase 2A finished with status: READY_FOR_PHASE2B

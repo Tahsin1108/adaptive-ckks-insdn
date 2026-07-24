@@ -1,0 +1,122 @@
+{
+  "README.md": {
+    "bytes": 2181,
+    "sha256": "b24202f53405915b3c7319b563b55962712d48755f3a859a1c28575db270e535"
+  },
+  "__pycache__/phase2a_bootstrap.cpython-313.pyc": {
+    "bytes": 2868,
+    "sha256": "22b1070107d294d4771812be2169522dde0778f26e686b0936367cf243493c60"
+  },
+  "__pycache__/phase2a_run.cpython-313.pyc": {
+    "bytes": 4330,
+    "sha256": "2b950e253df61014a6340c5c8a5e461ae5591668ab7d4e7d3d87c5fae5bd0806"
+  },
+  "phase2a_bootstrap.py": {
+    "bytes": 1646,
+    "sha256": "4fe4fb5e00d26438979f7790f080e0ca199977aca016b9a907355baf2ad86ab3"
+  },
+  "phase2a_run.py": {
+    "bytes": 2538,
+    "sha256": "ef3abc07aa919c34d842982ff66ab769b182013c983d71169dce178fc4e7bce3"
+  },
+  "requirements_phase2a.txt": {
+    "bytes": 107,
+    "sha256": "4f93d7cf61870b273aca8e7402808a5f05d77c735f929bb32c1f9bc46a28f561"
+  },
+  "src/phase2a/__init__.py": {
+    "bytes": 81,
+    "sha256": "048798ae8766da04724d70c1be26d810e3c1f78dc635363576e3b4420eaca196"
+  },
+  "src/phase2a/__pycache__/__init__.cpython-313.pyc": {
+    "bytes": 260,
+    "sha256": "16ec39d183ba3d301c142c8bf88ab7e5370023a30ce7cea504d1957e6eead1ed"
+  },
+  "src/phase2a/__pycache__/checkpoints.cpython-313.pyc": {
+    "bytes": 3246,
+    "sha256": "8b56b83594d75288c8d495857e4dba7860c2c9470cf99f10347cd7ae1820efb9"
+  },
+  "src/phase2a/__pycache__/config.cpython-313.pyc": {
+    "bytes": 2387,
+    "sha256": "5d07c3e280bfdc7894e4cde7ca516bdffda4067364e19f16d7627a4e878964ed"
+  },
+  "src/phase2a/__pycache__/data_pipeline.cpython-313.pyc": {
+    "bytes": 11130,
+    "sha256": "16d6aa7be34d522a045370ff0d255e2889d9a7111c18f5f2bd23e3d8fa6b0dd7"
+  },
+  "src/phase2a/__pycache__/grouped_validation.cpython-313.pyc": {
+    "bytes": 4338,
+    "sha256": "e7528975cb59292e310b9344f175a6919bd13a2a13600a9df253ea2f8e80c8db"
+  },
+  "src/phase2a/__pycache__/io_utils.cpython-313.pyc": {
+    "bytes": 2299,
+    "sha256": "ad67292f7a96cfc67644b96dfd770559fd7e016006fe2cd359138b788659fb4e"
+  },
+  "src/phase2a/__pycache__/linear_eval.cpython-313.pyc": {
+    "bytes": 4852,
+    "sha256": "93295a2073bfa3bc30ad10f0b1a87119b9a7092117336806bd3cec532c48c695"
+  },
+  "src/phase2a/__pycache__/metrics.cpython-313.pyc": {
+    "bytes": 3288,
+    "sha256": "f88bb261c605c1aa9989f804b995f825a1288dcb3dd58914bcf9176017505974"
+  },
+  "src/phase2a/__pycache__/port_ablation.cpython-313.pyc": {
+    "bytes": 5462,
+    "sha256": "7326de7295c398e27cca723be0fb1b19c56b9b5e286eaf3bd4047d1b3dfaba1c"
+  },
+  "src/phase2a/__pycache__/report.cpython-313.pyc": {
+    "bytes": 13649,
+    "sha256": "43cfa1ce9c5a0f5f5314288816b46a045550e3afc10de0b244ae211c0d314096"
+  },
+  "src/phase2a/__pycache__/runner.cpython-313.pyc": {
+    "bytes": 6936,
+    "sha256": "efd152a64728fb93da12a62131df59181e30fde34348d05df4bdaa2d96685524"
+  },
+  "src/phase2a/__pycache__/square_eval.cpython-313.pyc": {
+    "bytes": 8672,
+    "sha256": "4131a11dcd617a93c418c3f03fb093619462782b5e5a64a9c314dd8896720c67"
+  },
+  "src/phase2a/checkpoints.py": {
+    "bytes": 1579,
+    "sha256": "a196ed2f82bee407a210e09bc5f91214d6a3075ed6280e76cb1f0ae72209fd39"
+  },
+  "src/phase2a/config.py": {
+    "bytes": 1312,
+    "sha256": "d669d60d268a0de092a67dda61a4cf8f76405a6c5161b56af20916007719f762"
+  },
+  "src/phase2a/data_pipeline.py": {
+    "bytes": 7572,
+    "sha256": "c01221d159cfd63416515328bb1668bb3dbd82d45c06d5d99f28a2b1e5fe1589"
+  },
+  "src/phase2a/grouped_validation.py": {
+    "bytes": 4167,
+    "sha256": "09842bb6ede7f20de4a4ac500eda9785cf0e58cf7a18a43bddc587cf6447daed"
+  },
+  "src/phase2a/io_utils.py": {
+    "bytes": 1000,
+    "sha256": "e08080690e4eda044b20ad3a894e414fc71df95545d94ca4fd2fb3084534dc25"
+  },
+  "src/phase2a/linear_eval.py": {
+    "bytes": 4523,
+    "sha256": "9c30e9bd88c1b3b36f0c9e4fed35e4a9b0d1c62244b0176f5324433ed7dd60b5"
+  },
+  "src/phase2a/metrics.py": {
+    "bytes": 2710,
+    "sha256": "4142542e383cecd4766935feaf2b79f3c55575d5253af6694372726dfad380f6"
+  },
+  "src/phase2a/port_ablation.py": {
+    "bytes": 5538,
+    "sha256": "ff8f2ff58781098fa0817e7b4e2c0c5f29b907d85766e636a64cf1d90785adc3"
+  },
+  "src/phase2a/report.py": {
+    "bytes": 11295,
+    "sha256": "03d9e52d9feceab38701caca139eca2af96ab10d8dda0cf6624590d72f11c518"
+  },
+  "src/phase2a/runner.py": {
+    "bytes": 5086,
+    "sha256": "ce53f4231deb32e59da5146591c856e453a6aa066b13fe6581561325bffe017c"
+  },
+  "src/phase2a/square_eval.py": {
+    "bytes": 5492,
+    "sha256": "8b8069114bbf33492180352dc91cfd8836321da6c41fe3f0f1a1e9737585869f"
+  }
+}

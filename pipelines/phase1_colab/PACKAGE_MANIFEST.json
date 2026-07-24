@@ -1,0 +1,154 @@
+{
+  "README.md": {
+    "bytes": 3085,
+    "sha256": "93f241c9ff7abb56648316f0e2396e8e39aefdd56c7e50ae23b4fc0e4d7e474d"
+  },
+  "__pycache__/colab_bootstrap.cpython-313.pyc": {
+    "bytes": 2760,
+    "sha256": "47c7bb7292eb4f6c2df75c8336e38495d4589fdb4ae60a031808bb9e872b74c5"
+  },
+  "__pycache__/colab_run.cpython-313.pyc": {
+    "bytes": 3324,
+    "sha256": "6a3a75ef0771c678046243684a0055e0ef45d4872e2a76ebc30b080e409551b0"
+  },
+  "colab_bootstrap.py": {
+    "bytes": 1579,
+    "sha256": "a03aca54beff93427892d90d31ea00a08e7040ac96a8efbe0e4df9990ffe5e46"
+  },
+  "colab_run.py": {
+    "bytes": 2006,
+    "sha256": "70e387be76c67bb695e1c0f214adc331887921f7b276cc52611f2e19d833238b"
+  },
+  "requirements_colab.txt": {
+    "bytes": 141,
+    "sha256": "74edb70588e2f11cb13cc73221b5857e67e390393f28393cac2ffa4a3ff877ee"
+  },
+  "src/adaptive_ckks_pipeline/__init__.py": {
+    "bytes": 58,
+    "sha256": "52c584713865a778b7a12f0b76dcf4b740c5500e46c978665758feef18ea60bb"
+  },
+  "src/adaptive_ckks_pipeline/__pycache__/__init__.cpython-313.pyc": {
+    "bytes": 244,
+    "sha256": "960eb8d4789f56543d1a5ea75f42669a6bc18f693672d3d90735003b35505f50"
+  },
+  "src/adaptive_ckks_pipeline/__pycache__/config.cpython-313.pyc": {
+    "bytes": 2276,
+    "sha256": "9a1021b9aca662898fd3b61d6d6bd6be05d55e3a7a5b20ddfa3aaec1a24f7367"
+  },
+  "src/adaptive_ckks_pipeline/__pycache__/paths.cpython-313.pyc": {
+    "bytes": 1747,
+    "sha256": "3bf9f02f6235c82558a0e47009f25d995b8057c3bc360cf329c302727dd99148"
+  },
+  "src/adaptive_ckks_pipeline/__pycache__/runner.cpython-313.pyc": {
+    "bytes": 4823,
+    "sha256": "729cf8aa76bc13f64fe80388d3a14f4c0de4fd74151734310173f13dc2ece2b6"
+  },
+  "src/adaptive_ckks_pipeline/config.py": {
+    "bytes": 1167,
+    "sha256": "2a7ac9aac447e13f15e129915a401ef87cc11ecd24d8ffa9abb2f92cf5fddb0f"
+  },
+  "src/adaptive_ckks_pipeline/paths.py": {
+    "bytes": 1090,
+    "sha256": "599472425f674d55307d3ca048cb3a2a166b6846c5494dc05ebb6083623f6e38"
+  },
+  "src/adaptive_ckks_pipeline/runner.py": {
+    "bytes": 3337,
+    "sha256": "e3bc4212efa6d7eb05d6cff8830b740645f0013be7a968738a954c7f3feffca1"
+  },
+  "src/adaptive_ckks_pipeline/sections/__init__.py": {
+    "bytes": 367,
+    "sha256": "56946ed6c48683e9b62e24064133488a0f32c5366a7dcba1394e7e898e45f5ec"
+  },
+  "src/adaptive_ckks_pipeline/sections/__pycache__/__init__.cpython-313.pyc": {
+    "bytes": 491,
+    "sha256": "9aaec0f85aa3d858abd2d58bc5787720f9abe90b57804e39e39fbe39b601210e"
+  },
+  "src/adaptive_ckks_pipeline/sections/__pycache__/section_01_setup.cpython-313.pyc": {
+    "bytes": 1614,
+    "sha256": "7a9d25d825bb2b43804d014a2a1aa7f2d019fff282b000ad4f4fcf15e319cddb"
+  },
+  "src/adaptive_ckks_pipeline/sections/__pycache__/section_02_audit.cpython-313.pyc": {
+    "bytes": 6663,
+    "sha256": "8232888cd4428252d71725a6504bdd9f170be7923c580e34297ced8cb7d63dfb"
+  },
+  "src/adaptive_ckks_pipeline/sections/__pycache__/section_03_preprocessing.cpython-313.pyc": {
+    "bytes": 13118,
+    "sha256": "a070c537a7c18c51a711235757899b0d9684866c77b06de944c8e086f89a8486"
+  },
+  "src/adaptive_ckks_pipeline/sections/__pycache__/section_04_linear.cpython-313.pyc": {
+    "bytes": 5759,
+    "sha256": "45f4adc31ef12bec39fc30331b0bd17a2da887d4a992c50481f956df9b7377d9"
+  },
+  "src/adaptive_ckks_pipeline/sections/__pycache__/section_05_neural.cpython-313.pyc": {
+    "bytes": 15194,
+    "sha256": "4944672806b36031ca367c5cdccad41bb69fd8fef565b31564db0d93dbde0c80"
+  },
+  "src/adaptive_ckks_pipeline/sections/__pycache__/section_06_export.cpython-313.pyc": {
+    "bytes": 13336,
+    "sha256": "b3dfebc06aae740445bdd4075110e62f6e0adf2c93bf4143d778f94890c10a4e"
+  },
+  "src/adaptive_ckks_pipeline/sections/section_01_setup.py": {
+    "bytes": 1081,
+    "sha256": "89a4b32a3681bad6b4c1c19ab8056a2f26b60df35f8c695fd7f0fdaf3ba36132"
+  },
+  "src/adaptive_ckks_pipeline/sections/section_02_audit.py": {
+    "bytes": 5339,
+    "sha256": "4753d5206cfb649520ad08826f8e424135b3ea19bf17c7cb0eac961b034ed832"
+  },
+  "src/adaptive_ckks_pipeline/sections/section_03_preprocessing.py": {
+    "bytes": 10366,
+    "sha256": "fa254b474b2cd2fa23f31735975be82ffde28e76d7efb8d50ec31f8a28c32429"
+  },
+  "src/adaptive_ckks_pipeline/sections/section_04_linear.py": {
+    "bytes": 5847,
+    "sha256": "af68c9720967453636e612d6684f835dd86b4e7ac34f02f7017a2a17d8ddb25c"
+  },
+  "src/adaptive_ckks_pipeline/sections/section_05_neural.py": {
+    "bytes": 13144,
+    "sha256": "af667d895c47055a7e327a54e1d64576efd18487393ff4496f2e88acdb2fb986"
+  },
+  "src/adaptive_ckks_pipeline/sections/section_06_export.py": {
+    "bytes": 11852,
+    "sha256": "838a04816022bb759b3f66d91c5e4d17f00664a43aadfaec0e821f4ea9c47282"
+  },
+  "src/adaptive_ckks_pipeline/utils/__pycache__/checkpoint.cpython-313.pyc": {
+    "bytes": 3377,
+    "sha256": "4932bafb124b769d4e90105a9767e71fe87de65143cb4b6de3f7524f0d4cfe4e"
+  },
+  "src/adaptive_ckks_pipeline/utils/__pycache__/data_utils.cpython-313.pyc": {
+    "bytes": 7165,
+    "sha256": "4fe15f09ed14d500e31aa31459cfaf96dff6034f039781c4b9a99d7e358e5319"
+  },
+  "src/adaptive_ckks_pipeline/utils/__pycache__/io_utils.cpython-313.pyc": {
+    "bytes": 2980,
+    "sha256": "a56160237a8175ee808e62cac6a7adebb1547e554bf41e2b833ab35ac7798f15"
+  },
+  "src/adaptive_ckks_pipeline/utils/__pycache__/metrics.cpython-313.pyc": {
+    "bytes": 3614,
+    "sha256": "8a442bfcca3046c37bff4c480eea2e2b3d7d7c0f1ce12d54dde2de98652478f9"
+  },
+  "src/adaptive_ckks_pipeline/utils/__pycache__/repro.cpython-313.pyc": {
+    "bytes": 3485,
+    "sha256": "bc51de431dabcf3687e0ab3e97beb9d65fbd310b4e99ba158e6f17b13603b902"
+  },
+  "src/adaptive_ckks_pipeline/utils/checkpoint.py": {
+    "bytes": 1811,
+    "sha256": "021ece2f99468aa95f0ca5f749b47441ee5722f94a5651f4e6295d28351e66b8"
+  },
+  "src/adaptive_ckks_pipeline/utils/data_utils.py": {
+    "bytes": 3677,
+    "sha256": "91bebdbbb12085a1aa3a61d4fdaf23423640e22e79328c1b02a68f48e602ed93"
+  },
+  "src/adaptive_ckks_pipeline/utils/io_utils.py": {
+    "bytes": 1396,
+    "sha256": "11ff6bbe45a79833fc6568e33d9490b1b9c89886eaee1a416be951ce9515d46e"
+  },
+  "src/adaptive_ckks_pipeline/utils/metrics.py": {
+    "bytes": 2527,
+    "sha256": "308f86907045cbff0b14dc4936e588675612cfde4ec5812598fdc8fb3b1831a7"
+  },
+  "src/adaptive_ckks_pipeline/utils/repro.py": {
+    "bytes": 1968,
+    "sha256": "b01e438f1bbc4c53f16da7c2c6eb2340b2ec1fb7dd8a9cb9aea5f5707c5b07cc"
+  }
+}

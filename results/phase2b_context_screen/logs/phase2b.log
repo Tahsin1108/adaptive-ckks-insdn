@@ -1,0 +1,217 @@
+2026-07-23 21:59:19,436 | INFO | Profile freeze checkpoint valid; skipping.
+2026-07-23 21:59:41,094 | INFO | Validating context lin8192_s30_compact
+2026-07-23 21:59:41,564 | INFO | Validating context lin8192_s35_compact
+2026-07-23 21:59:42,014 | INFO | Validating context lin8192_s40_compact
+2026-07-23 21:59:42,446 | INFO | Validating context lin8192_s40_standard
+2026-07-23 21:59:43,423 | INFO | Validating context sq8192_s30
+2026-07-23 21:59:45,377 | INFO | Validating context sq16384_s30
+2026-07-23 21:59:52,600 | INFO | Validating context sq16384_s35
+2026-07-23 21:59:58,098 | INFO | Validating context sq16384_s40
+2026-07-23 22:02:20,317 | INFO | Profile freeze checkpoint valid; skipping.
+2026-07-23 22:02:20,430 | INFO | Context validation checkpoint valid; skipping.
+2026-07-23 22:02:35,117 | INFO | Starting linear_fidelity__L24__lin8192_s30_compact
+2026-07-23 22:02:35,697 | INFO | L24 / lin8192_s30_compact: 8/48 encrypted samples
+2026-07-23 22:02:35,831 | INFO | L24 / lin8192_s30_compact: 16/48 encrypted samples
+2026-07-23 22:02:35,965 | INFO | L24 / lin8192_s30_compact: 24/48 encrypted samples
+2026-07-23 22:02:36,098 | INFO | L24 / lin8192_s30_compact: 32/48 encrypted samples
+2026-07-23 22:02:36,236 | INFO | L24 / lin8192_s30_compact: 40/48 encrypted samples
+2026-07-23 22:02:36,407 | INFO | L24 / lin8192_s30_compact: 48/48 encrypted samples
+2026-07-23 22:02:36,516 | INFO | Starting linear_fidelity__L24__lin8192_s35_compact
+2026-07-23 22:02:37,385 | INFO | L24 / lin8192_s35_compact: 8/48 encrypted samples
+2026-07-23 22:02:37,623 | INFO | L24 / lin8192_s35_compact: 16/48 encrypted samples
+2026-07-23 22:02:37,846 | INFO | L24 / lin8192_s35_compact: 24/48 encrypted samples
+2026-07-23 22:02:38,065 | INFO | L24 / lin8192_s35_compact: 32/48 encrypted samples
+2026-07-23 22:02:38,294 | INFO | L24 / lin8192_s35_compact: 40/48 encrypted samples
+2026-07-23 22:02:38,520 | INFO | L24 / lin8192_s35_compact: 48/48 encrypted samples
+2026-07-23 22:02:38,604 | INFO | Starting linear_fidelity__L24__lin8192_s40_compact
+2026-07-23 22:02:39,467 | INFO | L24 / lin8192_s40_compact: 8/48 encrypted samples
+2026-07-23 22:02:39,687 | INFO | L24 / lin8192_s40_compact: 16/48 encrypted samples
+2026-07-23 22:02:39,907 | INFO | L24 / lin8192_s40_compact: 24/48 encrypted samples
+2026-07-23 22:02:40,124 | INFO | L24 / lin8192_s40_compact: 32/48 encrypted samples
+2026-07-23 22:02:40,334 | INFO | L24 / lin8192_s40_compact: 40/48 encrypted samples
+2026-07-23 22:02:40,514 | INFO | L24 / lin8192_s40_compact: 48/48 encrypted samples
+2026-07-23 22:02:40,578 | INFO | Starting linear_fidelity__L24__lin8192_s40_standard
+2026-07-23 22:02:41,773 | INFO | L24 / lin8192_s40_standard: 8/48 encrypted samples
+2026-07-23 22:02:42,003 | INFO | L24 / lin8192_s40_standard: 16/48 encrypted samples
+2026-07-23 22:02:42,230 | INFO | L24 / lin8192_s40_standard: 24/48 encrypted samples
+2026-07-23 22:02:42,466 | INFO | L24 / lin8192_s40_standard: 32/48 encrypted samples
+2026-07-23 22:02:42,697 | INFO | L24 / lin8192_s40_standard: 40/48 encrypted samples
+2026-07-23 22:02:42,942 | INFO | L24 / lin8192_s40_standard: 48/48 encrypted samples
+2026-07-23 22:02:43,007 | INFO | Starting linear_fidelity__L32__lin8192_s30_compact
+2026-07-23 22:02:43,508 | INFO | L32 / lin8192_s30_compact: 8/48 encrypted samples
+2026-07-23 22:02:43,616 | INFO | L32 / lin8192_s30_compact: 16/48 encrypted samples
+2026-07-23 22:02:43,724 | INFO | L32 / lin8192_s30_compact: 24/48 encrypted samples
+2026-07-23 22:02:43,847 | INFO | L32 / lin8192_s30_compact: 32/48 encrypted samples
+2026-07-23 22:02:43,955 | INFO | L32 / lin8192_s30_compact: 40/48 encrypted samples
+2026-07-23 22:02:44,063 | INFO | L32 / lin8192_s30_compact: 48/48 encrypted samples
+2026-07-23 22:02:44,131 | INFO | Starting linear_fidelity__L32__lin8192_s35_compact
+2026-07-23 22:02:44,633 | INFO | L32 / lin8192_s35_compact: 8/48 encrypted samples
+2026-07-23 22:02:44,739 | INFO | L32 / lin8192_s35_compact: 16/48 encrypted samples
+2026-07-23 22:02:44,855 | INFO | L32 / lin8192_s35_compact: 24/48 encrypted samples
+2026-07-23 22:02:44,962 | INFO | L32 / lin8192_s35_compact: 32/48 encrypted samples
+2026-07-23 22:02:45,067 | INFO | L32 / lin8192_s35_compact: 40/48 encrypted samples
+2026-07-23 22:02:45,173 | INFO | L32 / lin8192_s35_compact: 48/48 encrypted samples
+2026-07-23 22:02:45,230 | INFO | Starting linear_fidelity__L32__lin8192_s40_compact
+2026-07-23 22:02:45,759 | INFO | L32 / lin8192_s40_compact: 8/48 encrypted samples
+2026-07-23 22:02:45,872 | INFO | L32 / lin8192_s40_compact: 16/48 encrypted samples
+2026-07-23 22:02:45,973 | INFO | L32 / lin8192_s40_compact: 24/48 encrypted samples
+2026-07-23 22:02:46,075 | INFO | L32 / lin8192_s40_compact: 32/48 encrypted samples
+2026-07-23 22:02:46,175 | INFO | L32 / lin8192_s40_compact: 40/48 encrypted samples
+2026-07-23 22:02:46,275 | INFO | L32 / lin8192_s40_compact: 48/48 encrypted samples
+2026-07-23 22:02:46,355 | INFO | Starting linear_fidelity__L32__lin8192_s40_standard
+2026-07-23 22:02:47,448 | INFO | L32 / lin8192_s40_standard: 8/48 encrypted samples
+2026-07-23 22:02:47,627 | INFO | L32 / lin8192_s40_standard: 16/48 encrypted samples
+2026-07-23 22:02:47,809 | INFO | L32 / lin8192_s40_standard: 24/48 encrypted samples
+2026-07-23 22:02:48,000 | INFO | L32 / lin8192_s40_standard: 32/48 encrypted samples
+2026-07-23 22:02:48,186 | INFO | L32 / lin8192_s40_standard: 40/48 encrypted samples
+2026-07-23 22:02:48,367 | INFO | L32 / lin8192_s40_standard: 48/48 encrypted samples
+2026-07-23 22:03:00,830 | INFO | Starting linear_packing__L24__lin8192_s30_compact__b1
+2026-07-23 22:03:01,823 | INFO | Starting linear_packing__L24__lin8192_s30_compact__b8
+2026-07-23 22:03:09,208 | INFO | Starting linear_packing__L24__lin8192_s30_compact__b32
+2026-07-23 22:03:38,635 | INFO | Starting linear_packing__L24__lin8192_s35_compact__b1
+2026-07-23 22:03:39,758 | INFO | Starting linear_packing__L24__lin8192_s35_compact__b8
+2026-07-23 22:03:45,405 | INFO | Starting linear_packing__L24__lin8192_s35_compact__b32
+2026-07-23 22:04:14,925 | INFO | Starting linear_packing__L24__lin8192_s40_compact__b1
+2026-07-23 22:04:15,951 | INFO | Starting linear_packing__L24__lin8192_s40_compact__b8
+2026-07-23 22:04:23,324 | INFO | Starting linear_packing__L24__lin8192_s40_compact__b32
+2026-07-23 22:04:52,769 | INFO | Starting linear_packing__L24__lin8192_s40_standard__b1
+2026-07-23 22:04:54,845 | INFO | Starting linear_packing__L24__lin8192_s40_standard__b8
+2026-07-23 22:05:04,405 | INFO | Starting linear_packing__L24__lin8192_s40_standard__b32
+2026-07-23 22:05:52,578 | INFO | Starting linear_packing__L32__lin8192_s30_compact__b1
+2026-07-23 22:05:53,918 | INFO | Starting linear_packing__L32__lin8192_s30_compact__b8
+2026-07-23 22:06:01,438 | INFO | Starting linear_packing__L32__lin8192_s30_compact__b32
+2026-07-23 22:06:41,903 | INFO | Starting linear_packing__L32__lin8192_s35_compact__b1
+2026-07-23 22:06:43,036 | INFO | Starting linear_packing__L32__lin8192_s35_compact__b8
+2026-07-23 22:06:51,693 | INFO | Starting linear_packing__L32__lin8192_s35_compact__b32
+2026-07-23 22:07:31,034 | INFO | Starting linear_packing__L32__lin8192_s40_compact__b1
+2026-07-23 22:07:32,213 | INFO | Starting linear_packing__L32__lin8192_s40_compact__b8
+2026-07-23 22:07:41,770 | INFO | Starting linear_packing__L32__lin8192_s40_compact__b32
+2026-07-23 22:08:21,185 | INFO | Starting linear_packing__L32__lin8192_s40_standard__b1
+2026-07-23 22:08:24,094 | INFO | Starting linear_packing__L32__lin8192_s40_standard__b8
+2026-07-23 22:08:38,325 | INFO | Starting linear_packing__L32__lin8192_s40_standard__b32
+2026-07-23 22:09:54,588 | INFO | Starting square_fidelity__S16__sq8192_s30
+2026-07-23 22:09:58,273 | INFO | S16 / sq8192_s30: 8/48 encrypted samples
+2026-07-23 22:10:00,458 | INFO | S16 / sq8192_s30: 16/48 encrypted samples
+2026-07-23 22:10:02,693 | INFO | S16 / sq8192_s30: 24/48 encrypted samples
+2026-07-23 22:10:05,820 | INFO | S16 / sq8192_s30: 32/48 encrypted samples
+2026-07-23 22:10:08,926 | INFO | S16 / sq8192_s30: 40/48 encrypted samples
+2026-07-23 22:10:11,096 | INFO | S16 / sq8192_s30: 48/48 encrypted samples
+2026-07-23 22:10:11,171 | INFO | Starting square_fidelity__S16__sq16384_s30
+2026-07-23 22:10:24,182 | INFO | S16 / sq16384_s30: 8/48 encrypted samples
+2026-07-23 22:10:30,524 | INFO | S16 / sq16384_s30: 16/48 encrypted samples
+2026-07-23 22:10:38,713 | INFO | S16 / sq16384_s30: 24/48 encrypted samples
+2026-07-23 22:10:45,053 | INFO | S16 / sq16384_s30: 32/48 encrypted samples
+2026-07-23 22:10:53,544 | INFO | S16 / sq16384_s30: 40/48 encrypted samples
+2026-07-23 22:10:59,823 | INFO | S16 / sq16384_s30: 48/48 encrypted samples
+2026-07-23 22:17:25,164 | INFO | Profile freeze checkpoint valid; skipping.
+2026-07-23 22:17:26,549 | INFO | Context validation checkpoint valid; skipping.
+2026-07-23 22:17:43,862 | INFO | linear_fidelity__L24__lin8192_s30_compact checkpoint valid; skipping.
+2026-07-23 22:17:44,705 | INFO | linear_fidelity__L24__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 22:17:45,359 | INFO | linear_fidelity__L24__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 22:17:46,099 | INFO | linear_fidelity__L24__lin8192_s40_standard checkpoint valid; skipping.
+2026-07-23 22:17:46,711 | INFO | linear_fidelity__L32__lin8192_s30_compact checkpoint valid; skipping.
+2026-07-23 22:17:47,337 | INFO | linear_fidelity__L32__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 22:17:47,979 | INFO | linear_fidelity__L32__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 22:17:48,621 | INFO | linear_fidelity__L32__lin8192_s40_standard checkpoint valid; skipping.
+2026-07-23 22:18:10,971 | INFO | linear_packing__L24__lin8192_s30_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:18:11,687 | INFO | linear_packing__L24__lin8192_s30_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:18:12,334 | INFO | linear_packing__L24__lin8192_s30_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:18:12,949 | INFO | linear_packing__L24__lin8192_s35_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:18:13,586 | INFO | linear_packing__L24__lin8192_s35_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:18:14,225 | INFO | linear_packing__L24__lin8192_s35_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:18:14,863 | INFO | linear_packing__L24__lin8192_s40_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:18:16,107 | INFO | linear_packing__L24__lin8192_s40_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:18:16,708 | INFO | linear_packing__L24__lin8192_s40_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:18:17,406 | INFO | linear_packing__L24__lin8192_s40_standard__b1 checkpoint valid; skipping.
+2026-07-23 22:18:18,097 | INFO | linear_packing__L24__lin8192_s40_standard__b8 checkpoint valid; skipping.
+2026-07-23 22:18:18,734 | INFO | linear_packing__L24__lin8192_s40_standard__b32 checkpoint valid; skipping.
+2026-07-23 22:18:19,432 | INFO | linear_packing__L32__lin8192_s30_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:18:20,084 | INFO | linear_packing__L32__lin8192_s30_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:18:20,807 | INFO | linear_packing__L32__lin8192_s30_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:18:21,520 | INFO | linear_packing__L32__lin8192_s35_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:18:22,168 | INFO | linear_packing__L32__lin8192_s35_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:18:22,807 | INFO | linear_packing__L32__lin8192_s35_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:18:23,401 | INFO | linear_packing__L32__lin8192_s40_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:18:24,051 | INFO | linear_packing__L32__lin8192_s40_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:18:24,742 | INFO | linear_packing__L32__lin8192_s40_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:18:25,358 | INFO | linear_packing__L32__lin8192_s40_standard__b1 checkpoint valid; skipping.
+2026-07-23 22:18:26,011 | INFO | linear_packing__L32__lin8192_s40_standard__b8 checkpoint valid; skipping.
+2026-07-23 22:18:26,665 | INFO | linear_packing__L32__lin8192_s40_standard__b32 checkpoint valid; skipping.
+2026-07-23 22:18:59,463 | INFO | square_fidelity__S16__sq8192_s30 checkpoint valid; skipping.
+2026-07-23 22:18:59,516 | INFO | Starting square_fidelity__S16__sq16384_s30
+2026-07-23 22:19:15,745 | INFO | S16 / sq16384_s30: 8/48 encrypted samples
+2026-07-23 22:19:29,660 | INFO | S16 / sq16384_s30: 16/48 encrypted samples
+2026-07-23 22:19:40,113 | INFO | S16 / sq16384_s30: 24/48 encrypted samples
+2026-07-23 22:19:48,660 | INFO | S16 / sq16384_s30: 32/48 encrypted samples
+2026-07-23 22:19:59,230 | INFO | S16 / sq16384_s30: 40/48 encrypted samples
+2026-07-23 22:20:07,864 | INFO | S16 / sq16384_s30: 48/48 encrypted samples
+2026-07-23 22:20:08,014 | INFO | Starting square_fidelity__S16__sq16384_s35
+2026-07-23 22:20:26,470 | INFO | S16 / sq16384_s35: 8/48 encrypted samples
+2026-07-23 22:20:35,105 | INFO | S16 / sq16384_s35: 16/48 encrypted samples
+2026-07-23 22:20:45,496 | INFO | S16 / sq16384_s35: 24/48 encrypted samples
+2026-07-23 22:20:53,569 | INFO | S16 / sq16384_s35: 32/48 encrypted samples
+2026-07-23 22:21:04,038 | INFO | S16 / sq16384_s35: 40/48 encrypted samples
+2026-07-23 22:21:14,161 | INFO | S16 / sq16384_s35: 48/48 encrypted samples
+2026-07-23 22:21:14,271 | INFO | Starting square_fidelity__S16__sq16384_s40
+2026-07-23 22:21:31,460 | INFO | S16 / sq16384_s40: 8/48 encrypted samples
+2026-07-23 22:21:39,549 | INFO | S16 / sq16384_s40: 16/48 encrypted samples
+2026-07-23 22:21:49,998 | INFO | S16 / sq16384_s40: 24/48 encrypted samples
+2026-07-23 22:21:59,163 | INFO | S16 / sq16384_s40: 32/48 encrypted samples
+2026-07-23 22:22:08,549 | INFO | S16 / sq16384_s40: 40/48 encrypted samples
+2026-07-23 22:22:19,112 | INFO | S16 / sq16384_s40: 48/48 encrypted samples
+2026-07-23 22:22:35,741 | INFO | Starting square_packing__S16__sq8192_s30__b1
+2026-07-23 22:22:39,093 | INFO | Starting square_packing__S16__sq8192_s30__b4
+2026-07-23 22:22:46,492 | INFO | Starting square_packing__S16__sq16384_s30__b1
+2026-07-23 22:22:57,525 | INFO | Starting square_packing__S16__sq16384_s30__b4
+2026-07-23 22:23:19,955 | INFO | Starting square_packing__S16__sq16384_s35__b1
+2026-07-23 22:23:30,210 | INFO | Starting square_packing__S16__sq16384_s35__b4
+2026-07-23 22:23:52,785 | INFO | Starting square_packing__S16__sq16384_s40__b1
+2026-07-23 22:24:04,711 | INFO | Starting square_packing__S16__sq16384_s40__b4
+2026-07-23 22:25:12,670 | INFO | Phase 2B finished: READY_FOR_PHASE2C
+2026-07-23 22:29:40,033 | INFO | Profile freeze checkpoint valid; skipping.
+2026-07-23 22:29:40,104 | INFO | Context validation checkpoint valid; skipping.
+2026-07-23 22:30:00,710 | INFO | linear_fidelity__L24__lin8192_s30_compact checkpoint valid; skipping.
+2026-07-23 22:30:00,845 | INFO | linear_fidelity__L24__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 22:30:00,988 | INFO | linear_fidelity__L24__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 22:30:01,126 | INFO | linear_fidelity__L24__lin8192_s40_standard checkpoint valid; skipping.
+2026-07-23 22:30:01,278 | INFO | linear_fidelity__L32__lin8192_s30_compact checkpoint valid; skipping.
+2026-07-23 22:30:01,441 | INFO | linear_fidelity__L32__lin8192_s35_compact checkpoint valid; skipping.
+2026-07-23 22:30:01,590 | INFO | linear_fidelity__L32__lin8192_s40_compact checkpoint valid; skipping.
+2026-07-23 22:30:01,747 | INFO | linear_fidelity__L32__lin8192_s40_standard checkpoint valid; skipping.
+2026-07-23 22:30:22,923 | INFO | linear_packing__L24__lin8192_s30_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:30:22,989 | INFO | linear_packing__L24__lin8192_s30_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:30:23,035 | INFO | linear_packing__L24__lin8192_s30_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:30:23,087 | INFO | linear_packing__L24__lin8192_s35_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:30:23,145 | INFO | linear_packing__L24__lin8192_s35_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:30:23,194 | INFO | linear_packing__L24__lin8192_s35_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:30:23,239 | INFO | linear_packing__L24__lin8192_s40_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:30:23,284 | INFO | linear_packing__L24__lin8192_s40_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:30:23,355 | INFO | linear_packing__L24__lin8192_s40_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:30:23,424 | INFO | linear_packing__L24__lin8192_s40_standard__b1 checkpoint valid; skipping.
+2026-07-23 22:30:23,473 | INFO | linear_packing__L24__lin8192_s40_standard__b8 checkpoint valid; skipping.
+2026-07-23 22:30:23,536 | INFO | linear_packing__L24__lin8192_s40_standard__b32 checkpoint valid; skipping.
+2026-07-23 22:30:23,586 | INFO | linear_packing__L32__lin8192_s30_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:30:23,653 | INFO | linear_packing__L32__lin8192_s30_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:30:23,700 | INFO | linear_packing__L32__lin8192_s30_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:30:23,764 | INFO | linear_packing__L32__lin8192_s35_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:30:23,809 | INFO | linear_packing__L32__lin8192_s35_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:30:23,854 | INFO | linear_packing__L32__lin8192_s35_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:30:23,901 | INFO | linear_packing__L32__lin8192_s40_compact__b1 checkpoint valid; skipping.
+2026-07-23 22:30:23,948 | INFO | linear_packing__L32__lin8192_s40_compact__b8 checkpoint valid; skipping.
+2026-07-23 22:30:23,999 | INFO | linear_packing__L32__lin8192_s40_compact__b32 checkpoint valid; skipping.
+2026-07-23 22:30:24,043 | INFO | linear_packing__L32__lin8192_s40_standard__b1 checkpoint valid; skipping.
+2026-07-23 22:30:24,089 | INFO | linear_packing__L32__lin8192_s40_standard__b8 checkpoint valid; skipping.
+2026-07-23 22:30:24,145 | INFO | linear_packing__L32__lin8192_s40_standard__b32 checkpoint valid; skipping.
+2026-07-23 22:30:40,145 | INFO | square_fidelity__S16__sq8192_s30 checkpoint valid; skipping.
+2026-07-23 22:30:40,205 | INFO | square_fidelity__S16__sq16384_s30 checkpoint valid; skipping.
+2026-07-23 22:30:40,249 | INFO | square_fidelity__S16__sq16384_s35 checkpoint valid; skipping.
+2026-07-23 22:30:40,294 | INFO | square_fidelity__S16__sq16384_s40 checkpoint valid; skipping.
+2026-07-23 22:30:56,136 | INFO | square_packing__S16__sq8192_s30__b1 checkpoint valid; skipping.
+2026-07-23 22:30:56,202 | INFO | square_packing__S16__sq8192_s30__b4 checkpoint valid; skipping.
+2026-07-23 22:30:56,247 | INFO | square_packing__S16__sq16384_s30__b1 checkpoint valid; skipping.
+2026-07-23 22:30:56,292 | INFO | square_packing__S16__sq16384_s30__b4 checkpoint valid; skipping.
+2026-07-23 22:30:56,342 | INFO | square_packing__S16__sq16384_s35__b1 checkpoint valid; skipping.
+2026-07-23 22:30:56,386 | INFO | square_packing__S16__sq16384_s35__b4 checkpoint valid; skipping.
+2026-07-23 22:30:56,440 | INFO | square_packing__S16__sq16384_s40__b1 checkpoint valid; skipping.
+2026-07-23 22:30:56,489 | INFO | square_packing__S16__sq16384_s40__b4 checkpoint valid; skipping.
+2026-07-23 22:31:40,734 | INFO | Phase 2B finished: READY_FOR_PHASE2C
