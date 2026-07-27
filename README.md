@@ -44,3 +44,5 @@ Read `docs/REPRODUCIBILITY.md`. The raw dataset is not included; expected names 
 - Phase 2C workload replay: 330/330 completed runs
 
 The Phase 2C gate text mentions a possible future SDN integration. That integration was not performed and is outside the claims of this repository.
+
+[![DOI](https://zenodo.org/badge/1310554156.svg)](https://doi.org/10.5281/zenodo.21622747)
